@@ -1,68 +1,8 @@
 {
-  "fetchedAt": "2026-11-27T18:02:13Z",
+  "fetchedAt": "2026-11-29T16:54:37Z",
   "articles": [
     {
-      "id": "rss_TechCrunch_5",
-      "author": "TechCrunch",
-      "text": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks - The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "createdAt": "Wed, 25 Nov 2026 22:44:32 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_6",
-      "author": "TechCrunch",
-      "text": "FCC approves SpaceX plan to put AI data centers in space - The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "createdAt": "Wed, 25 Nov 2026 20:56:44 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_7",
-      "author": "TechCrunch",
-      "text": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work - OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "createdAt": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_8",
-      "author": "TechCrunch",
-      "text": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it - Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "createdAt": "Wed, 25 Nov 2026 19:54:57 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_9",
-      "author": "TechCrunch",
-      "text": "The canceled Tesla Cybertruck is the fastest-selling used truck in America - The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
-      "createdAt": "Wed, 25 Nov 2026 19:54:32 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_10",
-      "author": "TechCrunch",
-      "text": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’ - Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "createdAt": "Wed, 25 Nov 2026 19:44:24 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_NASA_6",
+      "id": "rss_NASA_8",
       "author": "NASA",
       "text": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement - How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE [&#8230;]",
       "translated": "",
@@ -72,17 +12,7 @@
       "retweets": null
     },
     {
-      "id": "rss_TechCrunch_11",
-      "author": "TechCrunch",
-      "text": "1Password said hackers broke into its internal systems, but customer passwords are safe - The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/",
-      "createdAt": "Wed, 25 Nov 2026 18:49:52 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_NASA_7",
+      "id": "rss_NASA_9",
       "author": "NASA",
       "text": "NASA Eyes Crop Candidates for Future Menus - As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving. Recent testing points to strawberries, […]",
       "translated": "",
@@ -92,7 +22,7 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_7",
+      "id": "rss_极客公园_9",
       "author": "极客公园",
       "text": "\n        Plaud、影石、小红书、Looki......我们发起了一场 AI 硬件圈的年度聚会\n       - 在模型飞速演进的 2026 年，硬件世界反而开始告别「爽文叙事」。 前两年聊 AI 硬件，行业里经常讨论做出一个取代智能手机的「下一代超级入口」的终局命题。听着很过瘾，但真干起来才发现，做硬件这事儿，哪有那么多一步登天。 今年，气氛明显不一样了。 创业者们扎进一个个具体的生活场景里，一批新形态的产品，正在一些新场景里逐渐成为共识。 所以，今年跑得最快的几个方向，都没有「下一代入口」那么性感的叙事，但又都挺有意思： 健康可穿戴 AI 加入后，原本冰冷的身体信号，变成了普通消费者随时能看懂的身体状态、训练指导和睡眠建议。可穿戴，正在从记录仪变成随身教练。 录音卡 录音也正在从单纯的「存储」，向可以随时调取的个人记忆，甚至工作助手演进。以至于行业已经开始讨论，这类可以在特定场景里采集大量物理世界上下文的设备，也许会成为 Personal Agent 的第一个硬件形态。 墨水屏 一个典型的「反参数叙事」品类。彩墨屏技术的成熟，加上开源插件生态的繁荣，墨水屏从阅读器，演进出",
       "translated": "",
@@ -102,27 +32,7 @@
       "retweets": null
     },
     {
-      "id": "rss_NASA_8",
-      "author": "NASA",
-      "text": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard - Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office. “I remember a poignant dialogue we had after the space shuttle Challenger disaster,” [&#8230;]",
-      "translated": "",
-      "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
-      "createdAt": "Wed, 25 Nov 2026 16:47:29 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_NASA_9",
-      "author": "NASA",
-      "text": "Eye of the Sahara - The Richat Structure, also known as the &#8220;Eye of the Sahara,&#8221; is seen from the International Space Station as it orbited above on Nov. 14, 2026. It is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania. In this type of geologic structure, rocks [&#8230;]",
-      "translated": "",
-      "url": "https://www.nasa.gov/image-article/eye-of-the-sahara/",
-      "createdAt": "Wed, 25 Nov 2026 16:21:04 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_8",
+      "id": "rss_极客公园_10",
       "author": "极客公园",
       "text": "\n        从手腕到雪鞋，运动可穿戴探索下一个可能 | 对话 Heygo\n       - 随身可穿戴，是智能硬件领域里一个非常清晰且明确的产品方向。 背后的逻辑，是把硬件「传感化」，用传感器在物理世界里拿到过去模型很难获得的上下文数据，再经过 AI 处理，最终兑现成高价值的个人服务。 落在具体产品上，目前已经可以看到两个「超级共识」的形态： 一类是以语音采集为抓手的个人效率工具，代表公司 Plaud 目前估值已经突破百亿；另一类是个人健康监测设备，这个赛道里既有超级巨头苹果旗下的 Apple&nbsp;Watch，也已经出现了 WHOOP、Oura 这样的新锐独角兽企业。 所以，对新晋入场的创业者们而言，要想在激烈竞争的共识里找到机会，大概率需要找到一个新的「非共识」切口：要么是新的数据，要么是新的场景。 2025 年在深圳成立的 Heygo，正是希望在单板滑雪这个垂直场景里，重新挖掘数据的价值。 创始人 Edward 是一个有着 7 年雪龄的资深滑雪用户。在他看来，滑雪一直缺少一把评估表现的「尺子」。教练只能隔着雪服凭经验判断，AI 看不懂全景相机拍的视频，智能手表能记下心率",
       "translated": "",
@@ -132,7 +42,7 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_9",
+      "id": "rss_极客公园_11",
       "author": "极客公园",
       "text": "\n        荣耀眼里的 AI 手机：前沿模型可以进来，但入口不能拿走\n       - 作者｜张勇毅 编辑｜郑玄 &nbsp; 11 月 23 日下午，荣耀在武汉发布了荣耀 700 系列，包括 700S、700 和 700 Pro 三款机型，补贴后 2899 元起，11 月 27 日开售。发布会上，全系 2 亿像素主摄、9000mAh 电池和背面那块 1.72 英寸小屏占了不少篇幅。 AI 手机助手 YOYO 豆包，这一代在荣耀 700 上有了专属的背屏显示载体｜图片来源：极客公园 但真正让手机圈竖起耳朵的，是荣耀官方通稿里的一个新称呼。荣耀手机上的 AI 助手一直叫 YOYO，到了荣耀 700 系列，它的正式名称变成了「AI 手机助手 YOYO 豆包」。 此前市面上搭载豆包手机助手的手机只有努比亚两代产品，荣耀 700 系列成了第二款搭载豆包的手机，只不过豆包在这台手机上的位置，和在努比亚手机上并不一样。 AI 能力，从手机正面到背面 荣耀 700 系列的 AI 能力，大半围绕这次机身背面的「AI 灵动背屏」和「YOYO 豆包」展开。 按荣耀官方介绍，新机首发了「AI 定制随心",
       "translated": "",
@@ -142,42 +52,12 @@
       "retweets": null
     },
     {
-      "id": "rss_触乐_8",
+      "id": "rss_触乐_9",
       "author": "触乐",
       "text": "触乐夜话：没想到丢账号这种事也发生在我身上 - 触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 重生，这一世我要把失去的都夺回来！（图/小罗） 前段时间，我可算是遭遇了一件对我来说堪称天塌了的大事：我发现我玩了数年的《最终幻想14》（下文简称《FF14》）账号，竟然没了。 作为一款已经运营了十多年的网游，《FF14》自然积累了相当庞大的内容，而我也在其中投入了难以计数的时间。如今，游戏已进入7.0版本的末期，而我出于各种原因，已经有一段时间没有打开过它了。 直到最近，随着8.0版本逐渐临近，相关消息越来越多，我身边那些还在关注《FF14》的朋友也开始变得&ldquo;躁动&rdquo;起来。 毕竟，在我们看来，最近两个大版本的表现简直称得上灾难，大家平时没少对着游戏破口大骂。甚至最近一段时间本游的知名笑话是，商城推出了一个可以精准跳过这两个&ldquo;大粪&rdquo;版本的剧情直通包，售价只需19元。所以可以说，就连官方自己都知道它们真的很糟糕&hellip;&hellip; 讲个笑话 但骂归骂，面对即将到来的新版本，大家多少还是抱有一点期待。也许这次真的不一样呢？ 在看完新的",
       "translated": "",
       "url": "http://www.chuapp.com/article/291785.html",
       "createdAt": "Wed, 25 Nov 2026 10:35:21 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_10",
-      "author": "极客公园",
-      "text": "\n        豆包个人 AI 助理「小豆」开启公测；存储承压，小米三季度经调整净利润下滑近六成；红果短剧上线时间管理功能 | 极客早知道\n       - 豆包旗下 AI 个人助理「小豆」开启公测，能够帮你处理日常事务 11 月 24 日消息，豆包官方今天宣布「小豆」正式开启公测，采用邀请制开放。用户凭邀请码即可开启体验，并获赠一定量免费额度。 小豆是豆包旗下的 AI 个人助理产品，采用对话式交互方式，在用户明确指令与授权范围内，协助你高效处理日常事务。官方宣称它是「一个懂你，还能主动帮你办事的豆包」。未来，小豆上的能力与体验也将逐步在豆包 App 上线。（来源：IT 之家） 特斯拉 SpaceX 合并最新进展曝光 据报道，马斯克旗下特斯拉与 SpaceX 的潜在合并交易迎来新进展，双方已经确定五名董事，分别负责指导各自特别委员会推进合并谈判。 这五人中，三人来自特斯拉，分别是董事长罗宾&middot;登霍尔姆、董事凯瑟琳&middot;威尔逊-汤普森以及杰克&middot;哈通。 SpaceX 方面则由红杉资本合伙人鲁洛夫&middot;博塔和董事兰迪&middot;格莱恩参与。",
-      "translated": "",
-      "url": "http://www.geekpark.net/news/374438",
-      "createdAt": "Wed, 25 Nov 2026 08:44:18 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_芥末堆_3",
-      "author": "芥末堆",
-      "text": "银河智学在GET2026分享多校实践，让个性化学习走进日常课堂 - “教育AI的价值，必须走进真实课堂去检验。",
-      "translated": "",
-      "url": "https://www.jiemodui.com/N/139672.html",
-      "createdAt": "Wed, 25 Nov 2026 07:34:57 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_BBC中文_10",
-      "author": "BBC中文",
-      "text": "宏福苑大火一週年：「這條刺永遠都在」，遺屬在傷痛中尋找答案 - 對許多家庭來說，道歉只是「最低消費」，他們仍在等一個完整的答案。BBC中文接觸了多位遇難者家屬，記錄他們怎樣度過這一年。",
-      "translated": "",
-      "url": "https://www.bbc.com/zhongwen/articles/c3j4r274lj82o/trad?at_medium=RSS&at_campaign=rss",
-      "createdAt": "Wed, 25 Nov 2026 03:21:30 GMT",
       "likes": null,
       "retweets": null
     },
@@ -202,17 +82,7 @@
       "retweets": null
     },
     {
-      "id": "rss_BBC中文_6",
-      "author": "BBC中文",
-      "text": "2026台灣地方選舉：「九合一」為何重要？選舉時程是什麼？ - 台灣的地方選舉又稱「九合一」選舉，每四年一次，多數落在總統任期中段的年底，故被視為總統的「期中考」。",
-      "translated": "",
-      "url": "https://www.bbc.com/zhongwen/articles/cp931k7xx4do/trad?at_medium=RSS&at_campaign=rss",
-      "createdAt": "Wed, 16 Sep 2026 04:47:26 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_9",
+      "id": "rss_触乐_10",
       "author": "触乐",
       "text": "许多人批评《GTA 6》，但这重要吗？ - 《GTA 6》在上市之后就掀起了猛烈的舆论风暴。 批评《GTA 6》的意见大体可以分为两个部分，其一是社会层面的，很多人对这款游戏的剧情不满，认为游戏的男主角杰森缺乏个性，女主角的性格又惹人生厌，由此引发出一系列批评。其二是游戏设计层面本身的，一些玩家认为这款游戏过于乏味，让玩家找不到&ldquo;GTA的感觉&rdquo;。 在社会层面上，游戏引发如此重大舆论风波的原因之一是GTA已经超越了单纯的游戏领域，而成为了一种&ldquo;文化现象&rdquo;。在《GTA 6》发售的那一个月里，几乎所有媒体、网红和论坛都在关注它，这也就导致了它成了真正意义上的流量密码。大量用户通过观看主播的游戏实况或游戏评论来建立对游戏的观感，而很多人对游戏的印象就是在这种传播过程中被扭曲和放大。 在初期，比较经典的传闻包括&ldquo;男主和另一个男人睡在一起&rdquo;（实际上是男主角和他的朋友玩游戏到深夜，两个人直接在男主家睡下）&ldquo;男主不能在同性恋夜店开枪&rdquo;（实际上游戏无法在所有夜店开枪）&ldquo;男主角为了迎接女主出狱要做各",
       "translated": "",
@@ -222,47 +92,7 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_11",
-      "author": "极客公园",
-      "text": "\n        黄仁勋，离开英伟达的 11 天\n       - 作者｜宇航猿 编辑｜靖宇 11 月 12 日，执掌英伟达 33 年的黄仁勋因被曝两段婚外情，突然辞去 CEO、总裁及董事职务，即刻生效。 硅谷，迎来一场剧烈的风暴。 11 月 17 日，黄仁勋在社交媒体发声，为给董事会制造麻烦深表后悔，同时明确递出话头，只要符合股东、员工与公司的最佳利益，他随时愿意回归。这封声明让英伟达股价在 27 分钟内从 150.45 美元跳涨至 155.35 美元。然而同一天的财报电话会上，董事会主席哈维&middot;琼斯冷硬地关上了门，宣布一致接受辞职，「无意让他复任 CEO」，并透露已聘请猎头公司海德思哲寻找继任者。 资本市场和科技圈，随即用最暴烈的方式投了反对票。黄仁勋离开后的 7 个交易日里，英伟达股价连跌约 28%，市值蒸发约 1.16 万亿美元。与此同时，一个名为「Stand with Jensen」的请愿网站在 8 天内收集了约 20.45 万个签名。 到了 11 月 23 日，仅仅过去 11 天，英伟达董事会推翻了自己六天前的公开表态。周末连开两次会后，董事会全票通过决议，恢复",
-      "translated": "",
-      "url": "http://www.geekpark.net/news/374431",
-      "createdAt": "Tue, 24 Nov 2026 17:58:05 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_芥末堆_4",
-      "author": "芥末堆",
-      "text": "九章老师2.0全新亮相，为教师配备专业智能教研组 - ​目前，教师可通过九章老师客户端与网页端体验。",
-      "translated": "",
-      "url": "https://www.jiemodui.com/N/139671.html",
-      "createdAt": "Tue, 24 Nov 2026 02:57:13 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_Solidot_9",
-      "author": "Solidot",
-      "text": "今天的老年人相比上一代人记忆力衰退放缓 - 今天的老年人相比上一代人认知衰退更慢记忆更好。一项针对 1910-1964 年间出生的 21.9 万人的研究发现，出生年份每向后推移十年，60 岁时的记忆力得分便会提高 10%。全世界很多国家的人口正在老龄化，患有痴呆症的人数也在上升。但过去四十年美国人任何年龄患痴呆症的个人风险下降了三分之二。研究人员推测，记忆力的提升可能得益于童年时期更好的教育、医疗保健和营养状况；而认知功能衰退速度的放缓，则可能受到人生后期多种因素的影响，例如心血管疾病和代谢性疾病治疗水平的改善。",
-      "translated": "",
-      "url": "https://www.solidot.org/story?sid=86006",
-      "createdAt": "Thu, 26 Nov 2026 23:58:59 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_Solidot_10",
-      "author": "Solidot",
-      "text": "英国人性生活频率大幅下降 - 根据发表在《柳叶刀》期刊上的一项研究，英国人性生活频率大幅下降，从 1990 年每月四次降至如今的每月两次；三分之一的 16–24 岁年轻人表示从未有过性行为，而 1990-2010 年间这一比例是五分之一；过去十年同性性行为的报告在增加；观看网络色情非常流行，一半年轻女性和近九成年轻男性表示过去一年曾看过色情；无子女女性明确表示不打算生育的比例过去十年间翻了一番；等等。",
-      "translated": "",
-      "url": "https://www.solidot.org/story?sid=86005",
-      "createdAt": "Thu, 26 Nov 2026 23:41:40 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_3",
+      "id": "rss_触乐_4",
       "author": "触乐",
       "text": "触乐夜话：去了WePlay - 触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 我的意中人是个出租车司机，有一天他会开着车来四叶草接我（图/小罗） 说来也怪，虽然人在上海，我却是第一次去WePlay。上周末的上海，虽然气温很低但好在天晴，哪怕这几天的太阳被戏称是冰箱里的灯泡，只起到一个照明的作用，但去过Bilibili World的朋友应该有所体会，一个不刮风下雨的好天气胜过黄金万两。 经典永流传（图源：B站UP主&ldquo;孑诺Sang&rdquo;） 这次的展会地点在国家会展中心，也就是大家口中的&ldquo;四叶草&rdquo;，因其形状为四叶草而得名，总建筑面积155万平方米，是目前世界上最大的建筑单体，很不幸，这一次我就充分领略了其之大。 WePlay的展馆在远离地铁口的一侧，入场路线需要绕场大半周，而四叶草作为一个会展综合体，同时举办好几个展是再正常不过的事，于是在出站后，我面对中国国际纺织机械展览会的展板和许多西装革履的中年商务人士陷入了迷茫，试图在人群中找到流露出一丝一毫游戏同好气息的人，哪怕只是一个痛包或者挂件呢！求求了出现吧！当然，很快我就抛弃了这种无谓的念头",
       "translated": "",
@@ -272,7 +102,7 @@
       "retweets": null
     },
     {
-      "id": "rss_触乐_4",
+      "id": "rss_触乐_5",
       "author": "触乐",
       "text": "DNFU2026嘉年华：和勇士们一起搞点“新动作” - ■ 1 从2024年起，几乎每年的这个时间段，我都会参加&ldquo;DNF宇宙&rdquo;（Dungeon&amp;Fighter Universe，简称DNFU）嘉年华，地点一路从深圳、上海再变换到这次的成都。参加的次数渐多，我也随之对DNFU嘉年华有了许多鲜明的印象：场地开阔，NPC还原又鲜活，游玩体验非常丰富；伴随着游戏本体展开的文创联动、公益活动，路人也会被吸引；有赛事，也有同人交流的场地，玩家多样性总会在过程中得到更多展示。 今年DNFU嘉年华的场地在成都东郊记忆，主题是&ldquo;玩点新动作&rdquo; 对于一款游戏来说，线下总是能够最直接地传达这款游戏的气质，和它当下的状态，甚至是它对未来的规划。而作为媒体，我也在这些参与的过程中，得以从一个更远、更持续的视角去观察嘉年华和DNF IP本身的变化。 比如，2024年，我在当时的嘉年华试玩了《地下城与勇士：卡赞》，这是DNF这个IP下第一款严格意义上的买断制单机游戏；去年，我在《代号Fight》的试玩区和工作人员开了一局，当时这款产品还没有正式面向玩家公布；今年",
       "translated": "",
@@ -282,17 +112,7 @@
       "retweets": null
     },
     {
-      "id": "rss_Solidot_11",
-      "author": "Solidot",
-      "text": "已故网络工程师 Dave Täht 获得 Jonathan B. Postel 服务奖 - 2025 年 4 月 1 日去世的网络工程师 Dave Täht 获得了互联网协会颁发的 Jonathan B. Postel 服务奖。今年初路由器发行版 OpenWrt 曾为纪念他而以他的名字命名 v25.12.0。互联网协会称：在 Täht 看来，视频通话中断、网页加载缓慢、进度条冻结——这些现象统称为缓冲区膨胀（bufferbloat）——都是阻碍互联网连接的障碍。所谓缓冲区膨胀是指数据在负责转发流量的硬件设备中滞留的时间。Täht 致力于寻找并推广解决网络拥塞的方案，旨在让人们真正享受到互联网的全部潜能。",
-      "translated": "",
-      "url": "https://www.solidot.org/story?sid=86004",
-      "createdAt": "Thu, 26 Nov 2026 23:24:13 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_0",
+      "id": "rss_TechCrunch_7",
       "author": "TechCrunch",
       "text": "Nvidia hits pause on chip shipments to Southeast Asia - Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
       "translated": "",
@@ -302,7 +122,7 @@
       "retweets": null
     },
     {
-      "id": "rss_TechCrunch_1",
+      "id": "rss_TechCrunch_8",
       "author": "TechCrunch",
       "text": "Is Alice Huang a spy or not? - The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
       "translated": "",
@@ -312,7 +132,7 @@
       "retweets": null
     },
     {
-      "id": "rss_TechCrunch_2",
+      "id": "rss_TechCrunch_9",
       "author": "TechCrunch",
       "text": "X finally gets parental controls after 20 years - Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
       "translated": "",
@@ -322,7 +142,7 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_4",
+      "id": "rss_极客公园_6",
       "author": "极客公园",
       "text": "\n        好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI\n       - 作者｜Lilyann 编辑｜靖宇 网上冲浪这么多年，你一定有过这样的经历：想取消一项自动续费，却怎么都找不到入口；明明是商家多扣了钱，申请退款却要层层转接；为了几十块钱，和客服解释半个小时，最后听到一句「非常抱歉，暂时无法为您处理」。 钱不一定很多，但就是咽不下这口气。更憋屈的是，你明明有道理，却没时间跟它耗。企业有一整套客服系统，而你可能只有一个午休时间。 现在，这种不对称的关系，终于迎来改变了。 AI，尤其是 Personal AI 的出现，让消费者可以把这些生活琐事，交给 AI 来处理，无论是邮件往来，或者是 App 上的申诉，Agent 都能一键代劳。 但是，新的问题，也出现了。 好消息是，AI 终于可以替你打客服电话了。坏消息是，电话那头可能也是 AI。 一边是企业派出的 AI 客服，一边是消费者派出的 AI 助理。双方不知疲倦地讨论一笔十几美元的账单争议，真正的消费者早就去忙别的了，只剩两个 AI 还在礼貌地交涉。 听起来像个黑色幽默，但在 2026 年的硅谷，这已经是创业公",
       "translated": "",
@@ -332,7 +152,7 @@
       "retweets": null
     },
     {
-      "id": "rss_TechCrunch_3",
+      "id": "rss_TechCrunch_10",
       "author": "TechCrunch",
       "text": "A month with the iPhone Duo has changed how I use my phone - From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
       "translated": "",
@@ -342,7 +162,7 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_5",
+      "id": "rss_极客公园_7",
       "author": "极客公园",
       "text": "\n        成本低九成、开源权重：MAGI-2 带动视频模型进入大掀桌时代\n       - 作者｜Cynthia 编辑｜郑玄 2026 年的视频大模型圈子，有一个心照不宣的保留节目：无论哪家推出新模型，最终的成绩页上，永远会留一行和 Seedance 2.5 的对标数据。 这款上半年坐稳行业标杆的闭源模型，如今成了整条赛道公认的「基准线」&mdash;&mdash; 快手可灵 Kling 3.0 上线，要比镜头控制与生成时长；阿里 Wan 3.0 推出，主打同画质下的性价比；MiniMax 发 H3 系列，也要在 AA 榜单上标清和 Seedance 的 Elo 分差。 你方唱罢我登场，榜首的排位刷了一轮又一轮，但行业的底色没变：顶尖能力始终攥在闭源厂商手里，靠云端 API 和创作平台对外输出。即便是开放基础模型权重的 MiniMax H3，其完整生成系统中仍有部分能力未开放。 直到 11 月 25 日，作为开源视频模型代表的Sand.ai 正式 掀桌，公司宣布： 旗下 480B 总参数的 MAGI-2 音视频统一模型，计划尽快开源全量权重，把 Seedance 2.5 级别的",
       "translated": "",
@@ -352,7 +172,7 @@
       "retweets": null
     },
     {
-      "id": "rss_TechCrunch_4",
+      "id": "rss_TechCrunch_11",
       "author": "TechCrunch",
       "text": "Grand Theft Auto VI proves why efficiency isn’t a virtue - On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
       "translated": "",
@@ -372,17 +192,7 @@
       "retweets": null
     },
     {
-      "id": "rss_芥末堆_1",
-      "author": "芥末堆",
-      "text": "从敢开口到为地球发声，51Talk 全球学员代表亮相联合国气候变化大会 - 这也是51Talk学员连续五年亮相COP舞台。",
-      "translated": "",
-      "url": "https://www.jiemodui.com/N/139674.html",
-      "createdAt": "Thu, 26 Nov 2026 13:09:56 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_6",
+      "id": "rss_极客公园_8",
       "author": "极客公园",
       "text": "\n        黄仁勋复职后首次主持全员大会：向员工道歉；iPhone Duo 零部件成本创历代 iPhone 新高；Anthropic 跌破发行价｜极客早知道\n       - 黄仁勋复职后首次主持全员大会：向员工道歉，称将调整管理方式 当地时间 11 月 24 日，英伟达 CEO 黄仁勋在复职后首次召开的公司全员大会上向员工道歉，承认自己违反了公司行为准则，并表示已经开始接受每日一个半小时的心理治疗。 他称自己犯下了「非常严重的个人错误」，伤害了家人，也辜负了员工，并感谢公司董事会给予自己第二次机会。 黄仁勋承认，以往过于强势的管理方式有时影响员工发挥主动性，今后将征求同事反馈，并接受针对自己的 360 度绩效评估。对于继任安排，他表示不认同传统接班人计划，认为董事会可以在需要时从管理团队中选择人选。 黄仁勋称，复职决定由董事会作出。英伟达此前的公告同时披露，董事会在决策过程中听取了美国政府高级官员的意见；针对相关事件的独立调查仍将继续。（来源：IT 之家） iPhone Duo 零部件成本率达 64%，创历代 iPhone 新高 11 月 25 日，CNMO 科技从「日经中文网",
       "translated": "",
@@ -392,27 +202,7 @@
       "retweets": null
     },
     {
-      "id": "rss_芥末堆_2",
-      "author": "芥末堆",
-      "text": "以科普启智 以数理筑基 以创新致远 “数学好玩”数理创新素养培育计划研讨会回顾 - 兴趣是在学习中产生的，要把数学的重要性和应用价值讲透。",
-      "translated": "",
-      "url": "https://www.jiemodui.com/N/139673.html",
-      "createdAt": "Thu, 26 Nov 2026 06:21:55 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_BBC中文_9",
-      "author": "BBC中文",
-      "text": "宏福苑大火一周年：居民受壓、媒體噤聲，為何悼念變得小心翼翼？ - 宏福苑大火一周年前夕，港府官員稱「政府絕對容許」合法活動，但有遺屬表示悼念活動受壓，也有新聞工作者向BBC中文透露，相關周年報導在製作完成後突然「被抽起」。",
-      "translated": "",
-      "url": "https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss",
-      "createdAt": "Thu, 26 Nov 2026 05:41:40 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_NASA_4",
+      "id": "rss_NASA_6",
       "author": "NASA",
       "text": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis - APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in [&#8230;]",
       "translated": "",
@@ -422,7 +212,7 @@
       "retweets": null
     },
     {
-      "id": "rss_NASA_5",
+      "id": "rss_NASA_7",
       "author": "NASA",
       "text": "Seeking Refuge on Resolution Island - New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
       "translated": "",
@@ -432,7 +222,7 @@
       "retweets": null
     },
     {
-      "id": "rss_触乐_5",
+      "id": "rss_触乐_6",
       "author": "触乐",
       "text": "《崩坏：因缘精灵》终于要回答“那个问题”了 - &ldquo;你死了。&rdquo; 在我无视警告，让主角拉动一根逗猫的绳子之后，屏幕上弹出了这三个字。我以为这和《崩坏：星穹铁道》里的恶搞剧情一样，不过是一次玩笑，但这次似乎不是。 黑暗的画面中，一段动画随之展开：&ldquo;前&middot;死生的真王&rdquo;阿姆斯泰达特坐在王座上，回忆起他与主角之间的契约。这份契约赋予了主角一项特殊能力：不会真正&ldquo;永亡&rdquo;。就像读档机制一样，动画结束后，阿姆斯泰达特又把主角推回了现实。 死了还要被嘲讽，哼 这已经不是我在今天开启的《崩坏：因缘精灵》三测中第一次死亡了。在剧情任务&ldquo;元理的游戏&rdquo;里，主角第一次进入任务时，因为没有满足通关条件，推开中庭大门的瞬间就触发了死亡。同样的，经过一段回溯，主角又被送回了任务起点。 如果你关注过《崩坏：因缘精灵》（下称《因缘精灵》）此前的一测和二测，应该对它的CRPG元素有所耳闻。这款米哈游&ldquo;崩坏&rdquo;系列的新作，不仅加入了由属性驱动的对话检定，还在部分任务中设计了分支选择与回溯机制，试图打破",
       "translated": "",
@@ -442,7 +232,7 @@
       "retweets": null
     },
     {
-      "id": "rss_触乐_6",
+      "id": "rss_触乐_7",
       "author": "触乐",
       "text": "触乐夜话：瞎折腾了一些设备 - 触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 打游戏和末世求生其实是一样的！（图/小罗） 我不知道这算不算某种怪癖&mdash;&mdash;当我出门时，我必须确保身上至少有一件以上的娱乐设备。在我仍需要搭乘广州地铁3号线通勤的日子里，我几乎每天都要背上一台游戏机。最开始是初版的Switch，我会用它玩&ldquo;塞尔达&rdquo;两部曲和《神界：原罪2》，后来，我已经通关了&ldquo;塞尔达&rdquo;们很久了，它的位置被一台年会里抽到的Steam Deck取代了。装完各种插件、过了一开始的新鲜劲儿之后，我其实很少在Steam Deck上玩游戏了。它很重，OLED屏幕对眼睛并不友好，它的系统也隔三差五地出问题&mdash;&mdash;但我仍然几乎每天都背着它出门。 随Steam Deck一起伺候我的还有一台七八年前的Kindle，型号应该是paper white3。我在某一年找第三方店铺给它做过&ldquo;升级&rdquo;:存储空间从原本的4GB加到了256GB，原生系统改成了某个第三方系统，让它可以兼容更多电子书的格式，同时还能打",
       "translated": "",
@@ -452,7 +242,7 @@
       "retweets": null
     },
     {
-      "id": "rss_触乐_7",
+      "id": "rss_触乐_8",
       "author": "触乐",
       "text": "做出百万销量爆款后，他们现在不做超过一年半的项目 - &ldquo;当时已经不想考虑太多，做完了赶紧上。&rdquo;2024年1月底，折腾近三年，&ldquo;奥秘之家&rdquo;终于上架了国风解谜游戏《山河旅探》。当时正是春节前夕，陈振没事会打开Steam瞄一眼后台&mdash;&mdash;越看他越心灰意冷，觉得游戏恐怕要&ldquo;扑街&rdquo;了。 陈振是奥秘之家的联合创始人。当时，他对这个结果不太意外。&ldquo;我们花了不少功夫做推广，但折腾到上线前，愿望单也没过3万。&rdquo;陈振回忆，&ldquo;按照一般经验，上线可能就两三万套。&rdquo; 在发售后第三天，游戏才迎来了转机。逍遥散人等游戏区UP主陆续上传直播录屏，《山河旅探》在玩家群体中迅速传播，每日销量涨至之前的大约两倍，势头持续了一两月。据国游销量榜统计，2024年，《山河旅探》年销量55万套。截至今年，《山河旅探》累计售出100万套。 Up主直播成为转折点 近日，奥秘之家再次露面，公布新游《潜梦者》。近三年过去，在他们身上发生了许多改变。 2024年，奥秘之家团队有40人，现在他们减少至30",
       "translated": "",
@@ -462,7 +252,7 @@
       "retweets": null
     },
     {
-      "id": "rss_BBC中文_4",
+      "id": "rss_BBC中文_10",
       "author": "BBC中文",
       "text": "白紙運動四年之後，上海青年公共空間去哪兒了？ - 白紙運動四年後，BBC中文對話多位上海酒吧、咖啡店老闆和昔日常客、白紙運動親歷者，在他們眼裡，青年空間是如何在四年裡逐漸消失的。",
       "translated": "",
@@ -492,12 +282,222 @@
       "retweets": null
     },
     {
-      "id": "rss_WSJ_4",
-      "author": "WSJ",
-      "text": "Can an App Replace a Personal Trainer? I Tested Nearly a Dozen to Find Out - Apps can add flexibility and freshness to your routine. Just try not to get injured.",
+      "id": "rss_机核_0",
+      "author": "机核",
+      "text": "我在这里干什么呢，我不属于这：读书节目《虚拟偶像爱朵露》Vol.1 - 本期时间轴制作：猪猪米 我们开始读威廉·吉布森的赛博朋克科幻作品《虚拟偶像爱朵露》，这是“桥三部曲”的第二部。在这部作品中，吉布森描绘了一种有趣的处于技术奇点前的人类社会状态，在这里，著名摇滚明星会爱上网络中诞生的智能，高科技低生活的混乱日常，会呈现出不同的质感。为了理解这一本成书于1996年的作品，我们可能还需要理解威廉·吉布森的文本风格和他的表达特点，在导读之后，我们会开启这个扑朔迷离的故事，开始我们稀里糊涂的第一期。",
       "translated": "",
-      "url": "https://www.wsj.com/articles/strength-training-apps-review-950a2d19?mod=rss_Technology",
-      "createdAt": "Sun, 26 Jan 2025 09:00:00 -0500",
+      "url": "https://www.gcores.com/radios/222592",
+      "createdAt": "Sun, 29 Nov 2026 23:00:00 +0800",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_Solidot_0",
+      "author": "Solidot",
+      "text": "天文学家在月球表面下发现巨大隧道证据 - 科学家长期以来推测，月球火山活动让内部布满了隧道——隧道由很久以前的熔岩流冲刷掏空而成。通过分析月球引力的细微变化，科学家现在发现了四条隧道的证据。每条隧道的宽度可能超过一公里，位于 100 米厚的月岩之下。对科学研究而言地下隧道具有多重意义：它们是洞察月球地质历史的重要窗口；未来可能成为月球人类探险者的庇护所。NASA 的两颗 Gravity Recovery and Interior Laboratory(GRAIL)探测器对月球引力场进行了详细测绘。研究人员通过分析数据识别了四个候选目标——一个位于月球最大蜿蜒月谷 Vallis Schröteri；一个位于月谷 Rima Mairan；另外两个位于 Wollaston 陨石坑附近。它们的引力特征都指向一个宽度不足 2 公里、藏在约 100 米岩层之下的隧道结构。",
+      "translated": "",
+      "url": "https://www.solidot.org/story?sid=86022",
+      "createdAt": "Sun, 29 Nov 2026 20:44:08 +0800",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_Solidot_1",
+      "author": "Solidot",
+      "text": "逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持 - WordPress 网站运行的 PHP 版本有三分之一 PHP 项目已停止支持不再发布安全更新，而第二大流行的版本 PHP 8.2 也将于 12 月 31 日停止支持，意味着逾半数 WordPress 网站运行的 PHP 版本已结束支持或即将结束支持。WordPress 使用 PHP 语言开发，PHP 运行在用户托管的主机服务器上而非 WordPress 内部。用户使用的版本取决于主机服务商。每个 PHP 版本大约会获得为期四年的官方安全修正支持，该版本就 EOF（End of Life）。统计数据显示，31% 的 WordPress 网站运行的 PHP 版本已停止支持；53% 的网站版本于 2027 年 1 月 1 日起停止支持；14% 的网站仍然运行 2022 年 11 月 28 日起停止支持 PHP 7.4。",
+      "translated": "",
+      "url": "https://www.solidot.org/story?sid=86021",
+      "createdAt": "Sun, 29 Nov 2026 20:00:22 +0800",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_机核_1",
+      "author": "机核",
+      "text": "玩游戏最爽的，是在游戏里当日子人？【视频播客音频版】 - 欢迎回到“核电波”！今天来聊聊为什么我们喜欢在游戏里过日子？本期为机核视频播客节目音频版，若大家想看我们在录节目的时候究竟是什么样的状态,可以关注我们的B站账号【核电波】 本期主播：Nadya / 西蒙 / Ryoma",
+      "translated": "",
+      "url": "https://www.gcores.com/radios/222892",
+      "createdAt": "Sun, 29 Nov 2026 17:48:23 +0800",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_0",
+      "author": "BBC",
+      "text": "Man charged with 16-year-old girl's murder - Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 29 Nov 2026 16:20:02 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_3",
+      "author": "BBC",
+      "text": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary - The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 29 Nov 2026 16:05:05 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_0",
+      "author": "IT之家",
+      "text": "神舟二十三号载人飞船顺利撤离空间站组合体 - IT之家 11 月 30 日消息，据中国载人航天工程办公室消息，北京时间 2026 年 11 月 29 日 23 时 42 分，神舟二十三号载人飞船与空间站组合体成功分离。分离前，航天员在地面人员的配合下，完成了空间站组合体状态设置、实验数据整理下传、留轨物资清理转运等撤离前各项工作，并进行了工作交接和在轨工作经验交流。后续，神舟二十三号载人飞船返回舱将在地面指令控制下择机再入返回，航天员张志远、黎家盈、穆罕默德 · 齐尚 · 阿里即将返回地球家园。综合IT之家此前报道，11 月 28 日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙。根据任务计划安排，首名外籍航天员穆罕默德 · 齐尚 · 阿里将乘坐神舟二十三号飞船返回，航天员朱杨柱将留轨完成一年期在轨驻留试验，与指令长汤洪波、航天员武毅共同执行神舟二十四号载人飞行任务。相关阅读：《张志远担任神舟二十三号返回指令长，将与黎家盈及巴基斯坦航天员一同返回》《东风着陆场准备就绪，迎接神舟二十三号飞船返回》《神舟二十三号和神舟二十四号航天员完成在轨交接，首名外籍航天员将返回",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/245.htm",
+      "createdAt": "Sun, 29 Nov 2026 16:02:26 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_4",
+      "author": "BBC",
+      "text": "No10 shelves immediate plans to strip Lord Mandelson of his peerage - The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 29 Nov 2026 15:50:48 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_TechCrunch_0",
+      "author": "TechCrunch",
+      "text": "Rocket, an Indian rival to Lovable and Replit, is shutting down - Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "translated": "",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "createdAt": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_1",
+      "author": "IT之家",
+      "text": "B 社陶德称《上古卷轴 6：哨兵》开发已达到工作室预定进度，落锤省设定坐实 - IT之家 11 月 29 日消息，据游戏媒体 GamesRadar 今天报道，《上古卷轴 6：哨兵》游戏已在 B 社内部开发很长一段时间。如今该工作室总监陶德 · 霍华德表示，他们对这款游戏的开发进展感到满意。IT之家从原报道获悉，陶德表示：“我们每天都在开发这款游戏。这是目前工作的重心。工作室的大多数成员都在参与其中。…… 我们正在以非常好的速度完成大量开发工作，每天都会实际游玩它。”本月早些时候，B 社终于公布了《上古卷轴 6》的副标题“哨兵”，并暗示游戏以落锤省为背景。陶德补充道：“我们很早以前就已经确定，游戏的背景设定在落锤省，也确定了游戏的整体方向、主题和故事。我们始终从世界观入手：玩家将探索怎样的世界？游戏整体会呈现怎样的基调？我们目前的进度符合原定计划，对游戏目前呈现出来的样子感到非常满意。”",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/244.htm",
+      "createdAt": "Sun, 29 Nov 2026 15:16:01 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_10",
+      "author": "BBC",
+      "text": "Scottish health watchdog reviewing death certificates at scandal-hit hospital - It comes after the watchdog said the incorrect cause of death was recorded for a patient who died during surgery.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 29 Nov 2026 15:08:54 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_TechCrunch_1",
+      "author": "TechCrunch",
+      "text": "The best gadgets to gift the readers in your life this holiday season - When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "translated": "",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "createdAt": "Sun, 29 Nov 2026 15:04:15 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_2",
+      "author": "IT之家",
+      "text": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存 - IT之家 11 月 29 日消息，据科技媒体 Tom's Hardware 昨天报道，玩家 CKx 最近在 itch.io 平台上架了《RAM Altman》游戏。你将在游戏中扮演 OpenAI CEO 萨姆 · 奥尔特曼的恶搞形象，挨家挨户偷走内存，目标是提高 RAM Altman 每个季度的业绩。据介绍，这款游戏采用等距视角和像素美术风格，如果玩家被汽车撞到，就会掉落一部分内存，这些内存可能会被加入工会的地精偷走。这款游戏还藏着许多小彩蛋和恶搞内容。例如玩家可以打开一台笔记本电脑、阅读服务条款并诱导用户同意捐出自己的内存，或者关掉智能冰箱上的广告、将所有受害者的照片上传到云端。IT之家从原报道获悉，这款游戏的作者 CKx 承认自己在创作中使用了生成式 AI，甚至连游戏说明也采用了诙谐的写法：“所有内容都是 AI 制作的。除了创意、标题、设计、游戏机制、角色、笑话、设计师的走路姿势，以及一长串解释哪些内容还不够好笑的备注之外。还有这段说明的大部分内容。”他还表示，这款游戏是由数据中心中的 AI 制作的，而 AI ",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/243.htm",
+      "createdAt": "Sun, 29 Nov 2026 15:03:27 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_SCMP_0",
+      "author": "SCMP",
+      "text": "From stealth jets to warship tours: what to watch at the Zhuhai air show - China’s military is expanding the Zhuhai air show into a full-spectrum defence exhibition, with the People’s Liberation Army Ground Force announcing plans to display its latest combat hardware alongside major air force and navy line-ups. Running from December 7 to 13, the 16th China International Aviation and Aerospace Exhibition will go beyond commercial aviation to highlight Beijing’s increasingly integrated military ca",
+      "translated": "",
+      "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
+      "createdAt": "Sun, 29 Nov 2026 15:00:12 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_3",
+      "author": "IT之家",
+      "text": "《GTA6》各大主机画质详情曝光：PS5 Pro 独占两项光追，XSS NPC 密度最低 - IT之家 11 月 29 日消息，据科技媒体 ComputerBase 今天报道，数据挖掘者 Tex2 近日从《GTA6》的配置文件中提取出信息，揭示 Rockstar 如何为 PS5、PS5 Pro、XSX、XSS 四台主机调整游戏画面设置，以及 PS5 Pro 额外的图形性能究竟用在哪些地方。据报道，PS5 Pro 版《GTA6》的纹理、植被和水体模拟画质等级，均与普通版 PS5 和 Xbox Series X 版相同。R 星主要将 PS5 Pro 多出来的 GPU 性能用于光线追踪。除全局光照之外，该机的包围体层次结构（BVH）质量也比其他主机高出一个等级，这种数据结构能够加快光追过程中，对光线可能击中物体的搜索速度。IT之家附 Tex2 曝光《GTA6》各主机画质设置详情如下：设置项目PS5 ProPS5Xbox Series XXbox Series S全局光照高中中中BVH 质量超高高高低光线追踪阴影（定向）高———光线追踪阴影（局部）高———反射效果低低低低镜面效果高高高高纹理高",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/242.htm",
+      "createdAt": "Sun, 29 Nov 2026 14:54:28 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_4",
+      "author": "IT之家",
+      "text": "阿里 Qoder IDE V1.42 手机远程控制回归：手机能看进度、点确认、追加指令，目前仅支持 iOS - IT之家 11 月 29 日消息，阿里 Qoder 今日宣布，Qoder IDE V1.42 更新后，Qoder 移动端现在也可以远程遥控 IDE 里的任务了。离开电脑后，手机上随时能看进度、点确认、追加指令，也可以新建或停掉任务。IT之家注：Qoder IDE 是阿里巴巴推出的 AI 编程 IDE，为 Qoder 产品矩阵的组成部分。据介绍，之前 Qoder IDE 的移动端远程控制只做在 Quest 视窗里。Quest 视窗下线后，这项功能也就跟着下线了。这次 V1.42 把移动端远程控制重新加回 Qoder IDE。把 Qoder IDE 升级到 V1.42、Qoder Mobile 升级到 1.48.0 及以上（目前仅支持 iOS），在 IDE「设置 &gt; 移动端」里打开远程控制和保持唤醒就能用。",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/241.htm",
+      "createdAt": "Sun, 29 Nov 2026 14:48:38 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_9",
+      "author": "BBC",
+      "text": "Israeli leadership rivals discuss differences but no more talks planned, reports say - Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 29 Nov 2026 14:47:03 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_5",
+      "author": "IT之家",
+      "text": "曝三星电机首次拒绝某全球科技巨头压价要求，MLCC 供应收紧成谈判筹码 - IT之家 11 月 29 日消息，据韩媒 Money Today 今天报道，三星电机拒绝某全球科技巨头提出的零部件降价要求。受人工智能行业需求旺盛影响，MLCC（IT之家注：多层陶瓷电容器）供应能力持续收紧。零部件供应商在与全球科技巨头的价格谈判中占据上风，这种局面十分罕见。据报道，有观点认为，三星电机与该巨头在价格谈判中掌握主动权，属公司成立以来首次。三星电机内部认为，如果该公司不愿意提高采购价格，那么专门为其分配产能就没有实际意义。此次谈判的导火索是内存价格大幅上涨带来的成本压力。随着内存成本上升，制造商面临的生产成本负担不断加重。如今各大 IT 企业普遍开始尝试压低非内存零部件的采购价格，弥补内存涨价带来的影响。但三星电机仍然拒绝这家科技巨头的压价要求，主要得益于其对大客户的交易依赖度较低，以及盈利结构发生了变化。据悉，这家公司在三星电机 MLCC 业务收入中的占比并不高。三星电机以前为了获得向全球客户供货的资历，即使需要承担满足该科技巨头严苛定制化规格的压力，也一直向其供应产品。如今 MLCC 涨价后，",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/240.htm",
+      "createdAt": "Sun, 29 Nov 2026 14:27:27 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_量子位_0",
+      "author": "量子位",
+      "text": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！” - 辍学并加入AI实验室",
+      "translated": "",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "createdAt": "Sun, 29 Nov 2026 14:27:27 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_量子位_1",
+      "author": "量子位",
+      "text": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "translated": "",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "createdAt": "Sun, 29 Nov 2026 14:27:14 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_6",
+      "author": "IT之家",
+      "text": "全球规模最大：CCF 计算机博物馆在横店正式开馆，建筑面积约 6 万平方米 - IT之家 11 月 29 日消息，中国计算机学会（CCF）宣布，CCF 计算机博物馆（CCM）今日在浙江东阳横店正式开馆。博物馆占地约 120 亩，建筑面积约 6 万平方米，是目前全球规模最大的计算机专题博物馆。IT之家获悉，计算机博物馆首创性提出了历史馆（相当于美国计算机历史博物馆 CHM）、科普馆（相当于计算机科学中心）、未来馆（相当于计算机主题乐园）三馆合一的思路。历史馆位于博物馆最下层，展陈面积约 6000 平方米，以人类计算科学技术史上的伟大发现和发明为主线，按时间线分为元计算时代、主机计算时代、网络计算机时代、移动计算与万物互联时代、计算 + 与计算未来五大展区，突出展示世界计算机发展史特别是中国计算机发展史的成就。科普馆以生活化场景和互动展项普及计算机知识，未来馆以沉浸式体验为主，面向青少年和公众打造计算主题体验空间。",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/239.htm",
+      "createdAt": "Sun, 29 Nov 2026 14:23:48 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_7",
+      "author": "IT之家",
+      "text": "12 月新机曝光：含 vivo S70 系列、小米 18、华为 nova 17 系列、荣耀 X90 Pro Max 等 - IT之家 11 月 29 日消息，博主 @体验more 今日曝光了预计将于 12 月发布的新款手机。IT之家汇总如下：vivo S70 系列：骁龙 8s，90W 快充，LYT610 旗舰级潜望长焦，“闪光外挂”「人像套装」，田曦薇代言小米 18：无背屏无防窥的小米 18 Pro华为 nova 17 系列：麒麟 8 系 + 200MP 超大底影像荣耀 X90 Pro Max：90W + 13300mAh 额定，电池容量再创新高星芒 OSTA O1：7 英寸 1.5K 四微曲，麒麟 9020 系OPPO A7 Ultra：12000mAh 级别大电池一加 Turbo 7 系列：骁龙 8 Gen 5 + 全局 165Hz + 200MP 大底影像REDMI Note 18 系列（大概率）相关阅读：《vivo S70 系列手机官宣：旗舰版自带变焦闪光灯，搭载 X 同款传感器索尼 LYTIA 610》《小米 18 标准版开放预约，预计下周官宣预热》《消息称华为 Mate 9",
+      "translated": "",
+      "url": "https://www.ithome.com/1/034/230.htm",
+      "createdAt": "Sun, 29 Nov 2026 14:06:02 GMT",
       "likes": null,
       "retweets": null
     }
