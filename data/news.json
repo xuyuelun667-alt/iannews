@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T01:21:36Z",
+  "fetchedAt": "2026-12-13T23:39:35Z",
   "articles": [
     {
       "id": "rss_WSJ_10",
@@ -22,42 +22,12 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_10",
+      "id": "rss_极客公园_11",
       "author": "极客公园",
       "text": "\n        17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光\n       - 12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」（GEEKPARK Innovation Festival，以下简称「IF」），在北京 798艺术区成功举办。 今年是 IF 的第 17 年，主题为「Revaluation 价值，另有答案」。过去四年，全球有 20 亿人开始使用 AI，但价值创造的扩散并没有同步发生。经验、技能与产品的定价正被 AI 重新改写。 IF 已经连续举办 17 年，这个舞台不仅见证了特斯拉创始人马斯克、谷歌董事长施密特、苹果联合创始人沃兹尼亚克、Uber 创始人卡拉尼克等全球传奇极客的亮相，还记录了雷军、张一鸣、王兴、黄峥、宇树王兴兴等中国杰出创新者的最初起点和高光时刻。 如今，极客公园已经成为由内容社区，与早期投资共同构成的创业者生态平台。 本次大会汇聚四十余位全球创新者，通过主舞台演讲、5 场「小场深谈」及极客市集等多元形式，探讨技术趋势、产品创新与人类未来，现场同步发布「2026 年度极客最爱好物」、「InnoForce 5",
       "translated": "",
       "url": "http://www.geekpark.net/news/375149",
       "createdAt": "Wed, 09 Dec 2026 21:25:51 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_11",
-      "author": "极客公园",
-      "text": "\n        字节告别「APP 工厂」\n       - &nbsp; 头图来源：视觉中国 &nbsp; 过去十几年，中国互联网公司的组织架构基本都是围绕产品搭建的：一个产品配一个团队，做大了升格为事业群，再往下孵化新的产品线。 这套逻辑属于移动互联网时代，那时用户规模和流量入口决定胜负，谁离产品和市场更近，谁就握有决策权。 大模型出现之后，这套逻辑开始失效。 决定一家公司上限的，不再是能做出多少个爆款产品，而是底层的计算与研发规模&mdash;&mdash;算力够不够、数据能不能打通、训练效率高不高，这些问题都无法在单条业务线内部解决。 过去两三年，大厂都在谈 All in AI，但真正为此动摇顶层架构的并不多，多数只是把 AI 团队内部归并，或者新设一个部门。 直到 12 月 8 日，字节跳动宣布新一轮组织架构调整，打破了已经运行五年的事业部制。 抖音、TikTok、今日头条、番茄小说、红果短剧，这些撑起公司基本盘的信息平台产品，其产品战略、工程研发、算法团队被整体抽离、分别归并，交由支颖、梁宇明、刘作涛三人统筹。 AI 方面，CEO 梁汝波兼任 Seed Model 大模型部",
-      "translated": "",
-      "url": "http://www.geekpark.net/news/375150",
-      "createdAt": "Wed, 09 Dec 2026 21:05:15 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_6",
-      "author": "触乐",
-      "text": "AI时代，创业者们涌入孵化器 - ■ 涌现的游戏孵化器 走到北京石景山区首钢园附近，一幢商业中心的顶层，有一处办公区。不同于普通的格子间，这里装修得看起来非常年轻化。浅橙色的色调显得相当活泼，除了在大平层铺开的几排办公桌，还有一处很长的走廊，沿途简短列举了整个中国游戏行业的发展。其中，《Flower》和《黑神话：悟空》占据了最显著的两个展示位置。公共区域附近，一处空地还在装修，据说未来会建一个小型的动捕棚，沙发上还横着一个可租赁的机器人。 虽然长廊看起来很类似于游戏博物馆，但它其实是一处专为游戏行业初创团队提供服务的孵化器。它在今年（2026年）4月刚刚落成，全称&ldquo;曜盟公会游戏电竞孵化器空间&rdquo;。目前，已经有二三十个小微团队在这里注册，其中包括来自中国传媒大学的学生创业者。 新兴孵化器往往坐落在政府提供的产业园区中 就在孵化器楼下的活动场地中，铼三实验室正在和首钢园联合举办&ldquo;YCMA&rdquo;（词元燃烧创作大赛）的线下开幕式，大量的高校学生和年轻的AI创作者在这里聚集，在活动中限时体验单人或寥寥数人利用AI创造作品的感觉。 触乐曾经报道过铼三实验室",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291822.html",
-      "createdAt": "Wed, 09 Dec 2026 17:39:32 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_7",
-      "author": "触乐",
-      "text": "触乐夜话：要是现实中健身也和游戏里一样就好了 - 触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 图/小罗 最近，我在玩《GTA6》时养成了一个非常好的习惯：健身，只不过是在游戏里。 作为一款以极强的现实感著称的开放世界游戏，《GTA6》在各种细节上都下了不少功夫，其中就包括一套相当完整的健身系统。从游戏的第一章开始，主角杰森的小屋里就摆放着各种健身器材，玩家可以操纵他进行卧推、深蹲等训练，训练结束后如果补充蛋白质，身体还能更快恢复。 我经常会刷到&ldquo;杰森三大项什么水平&rdquo;之类的视频 于是，在我的游戏流程里，主角们逐渐养成了一套相当规律的生活习惯。每天从床上醒来，第一件事不是去做任务，也不是开车出去闯荡，而是先老老实实地锻炼。我还会时刻检查游戏手机上的健身软件，只要到了健身时间，就觉得：嗯，又该健身了。 但在游戏前期，操作着杰森吭哧吭哧地练着三大项时，我就意识到了：怎么我在游戏里都能这么规律地健身，到了现实生活中，却总是对运动一拖再拖呢？简直是本末倒置。 重新开始规律运动这件事，其实已经在我的待办事项里躺了很久。自从开始工作以后，我越来越觉得，人真的不能缺少运动",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291828.html",
-      "createdAt": "Wed, 09 Dec 2026 17:15:00 +0800",
       "likes": null,
       "retweets": null
     },
@@ -78,46 +48,6 @@
       "translated": "",
       "url": "https://www.jiemodui.com/N/139721.html",
       "createdAt": "Wed, 09 Dec 2026 07:41:13 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_8",
-      "author": "触乐",
-      "text": "《无限大》宣传PV：一个不同于《GTA 6》的世界会是什么感觉？ - 《无限大》在今天对外公布了新的PV。当然，在这个时间节点放出一个关于&ldquo;开放世界游戏&rdquo;的PV，难免会被人拿来和当前正在成为热点话题的《GTA 6》做比较。但实际上，《无限大》的上线节点预定为2027年1月15日，现在也该是宣传的时候了。更何况，《GTA 6》确实非常厉害，可以说是游戏工业集大成者，当前游戏行业的奇观。但这确实也并不代表其他&ldquo;现代题材、开放世界游戏&rdquo;就不能做或者没有机会了。既然游戏总是要出的，那按自己的节奏当然也很正常。 《无限大》今日发布了最新PV 但我仍然不可避免地要把这两个游戏下意识地进行一些联系。我觉得包括《无限大》在内的大多数&ldquo;开放世界游戏&rdquo;目前都要解决的问题是，&ldquo;开放世界游戏&rdquo;听起来很厉害，但是如何做真正的&ldquo;开放世界&rdquo;，或者说如何在这个到处都是开放世界的世界中找到自己的特点，就是一个大问题。我们也能看到，不同的产品有各自的解决思路，而《无限大》作为开发周期相对长，开发实力相对",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291824.html",
-      "createdAt": "Tue, 08 Dec 2026 19:23:00 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_9",
-      "author": "触乐",
-      "text": "触乐夜话：夜访俱乐部 - 触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 回忆是彩色的！谢谢小罗（图/小罗） 最近，我在询问AI&ldquo;太累要如何快速休息时&rdquo;，它提供了一种NSDR非睡眠深度休息方法。在午休时，这种方法还挺有用，到了晚上，我再次尝试，随后就开始想象在童年的小道上骑车，接着就陷入了回忆。 催眠不成，反被回忆误。于是在一个周天晚上，我回了一趟小时候住的家。 它在一片员工家属区，刚刚走进去，就有植物、泥土混杂的味道扑面而来，深呼吸一口，一瞬间仿佛就回到了过去。在这个地方，我度过了上小学前的六年事故华北，骑自行车、打羽毛球和游泳都是在这里跟着叔叔学会的。它承载了许多记忆中的美好时光，也很适合养老&mdash;&mdash;这里有不少空置的土地，住着的老人用锄头将它们翻整成了耕地。老人们的日常生活非常规律，他们早间会出门浇水、施肥，吃了午饭，下午还会继续去地里除草，似乎只要围着这片菜地转，就有做不完的事。到了晚上，他们就会在院子里散步，或者去俱乐部玩。 种地，图源游戏《多洛克小镇》 周天，我在晚上7点半左右到了这里。俱乐部的门紧闭着，连门前的灯也没亮。四周楼",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291831.html",
-      "createdAt": "Tue, 08 Dec 2026 19:13:01 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_10",
-      "author": "触乐",
-      "text": "在重庆，用48倍速逐梦“世界杯”  - ■ 开球 12月5日下午，重庆铜梁龙体育场，一群嬢嬢和伯伯在公园里拿着移动音箱练歌，乐谱架上的谱子名正好叫《欢迎你来到这里》，从体育场传来的欢呼声与歌拍子遥相呼应，公园凉亭里的人们交头接耳，不时抬头望向体育场。有人说，是有个什么球星过来了，热闹得很。 体育场里正在举行&ldquo;渝超&rdquo;的八分之一决赛，双方分别是主场的铜梁仁和酒厂火龙队和南岸队，球员都是来自不同职业的业余选手。铜梁龙体育场是&ldquo;FC足球文化中国行&middot;重庆站&rdquo;的其中一站，巴西的球星卡卡先生在下午两点五十分左右出场。他先是与现场观众打招呼，观看了当地的非遗铜梁龙舞表演，并在最后为即将开始比赛的两支&ldquo;渝超&rdquo;队伍开球。 选手就位后，无人机带着球飞至球场中央半空后，将球放下。卡卡先生利落地接住球，随后将球踢向火龙队，比赛就此开始。 卡卡先生为比赛开球 铜梁龙赛场上呈现出与游戏中非常相似的氛围。比如，各队选手们会牵着穿着球服的孩子们走上球场，一起对四周的观众打招呼；还有一位身穿红袍红帽的伯伯，他在观众席之间游走，他一手拿着",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291823.html",
-      "createdAt": "Tue, 08 Dec 2026 19:11:27 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_11",
-      "author": "触乐",
-      "text": "在《原神》里读信的第6年，把一封信寄往现实世界 - 我经常在《原神》里读到各种信。 大多是生日来信，那些我亲密的、已经成为朋友的角色，总会在一年中的某个日子给我寄来一封小信；也有的信会在一些特殊的节日抵达，携着轻快的语气，伴随着有趣的活动、精美的礼物；当然，还有很多信并不是写给我的，比如阿兰写给木偶的信，西风骑士团寄给法尔伽团长的信&hellip;&hellip;我同样能够在其中读到那些珍贵的情谊。 在《原神》里，书信一直是一种重要的、为玩家们所熟悉的交流方式。玩家们既喜欢读信，也擅长从信中挖掘故事和情感。而如果你对《原神》的玩家社群有所关注，你会发现，这段时间，不仅仅是&ldquo;读信&rdquo;，很多《原神》玩家都开始认真地写起了一封寄往现实世界的&ldquo;回信&rdquo;。 9月27日，《原神》联合中国儿童少年基金会，发起了六周年特别公益行动&ldquo;拾音邮局&rdquo;。这是一个切实而落地的项目：《原神》向中国儿童少年基金会捐赠人民币100万元，用于支持&ldquo;共同成长计划&rdquo;困境儿童关爱公益项目。目前，湖南张家界市永定区、慈利县的6个&ldqu",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291830.html",
-      "createdAt": "Tue, 08 Dec 2026 19:05:00 +0800",
       "likes": null,
       "retweets": null
     },
@@ -182,37 +112,7 @@
       "retweets": null
     },
     {
-      "id": "rss_Solidot_11",
-      "author": "Solidot",
-      "text": "很多现代犬源于千年前 - 根据发表在《自然》期刊上的一项研究，惠比特犬、腊肠犬等现代欧洲犬的遗传谱系出现在约 1000 年前。这一结论来自对古代犬类基因组的分析，表明一些现代犬种的基础犬种比其正式培育还要早几百年。研究人员对来自西班牙、德国、匈牙利的 51 只古代犬的基因组进行测序，这些犬的年代距今约 5800 年至 127年。他们将这些基因组与其他古代犬基因组以及 331 个现代种的犬只进行比较显示，欧洲犬的遗传背景自约 4000 年前起基本稳定，但在追溯至公元 1200 年以后的 10 只犬中，有 6 只与特定现代犬种或类群的相似度更高。",
-      "translated": "",
-      "url": "https://www.solidot.org/story?sid=86137",
-      "createdAt": "Thu, 10 Dec 2026 23:51:59 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_10",
-      "author": "TechCrunch",
-      "text": "It shouldn’t be this easy to launch an online smear campaign - The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "createdAt": "Thu, 10 Dec 2026 23:08:36 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_TechCrunch_11",
-      "author": "TechCrunch",
-      "text": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4 - On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-      "translated": "",
-      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
-      "createdAt": "Thu, 10 Dec 2026 22:56:36 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_4",
+      "id": "rss_极客公园_5",
       "author": "极客公园",
       "text": "\n        字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争\n       - 作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御三家」。 到了 2026 年底，国产视频模型也出现了类似的竞争故事。今年风光了一整年的 Seedance，迎来了两个强劲的挑战者：Sand.ai 的 MAGI-2，以及阿里于 12 月 8 日发布的 HappyWan。 近期，三款模型一度占据 Higgsfield Arena 视频模型盲测榜单的前三席。 12 月 7 日 Higgsfield Arena 的榜单记录｜图片来源：SandBase 国产 AI 视频领域，似乎也有了自己的「御三家」。 三家公司的体量相差很大，字节和阿里都是拥有庞大产业生态的互联网巨头，Sand.ai（三呆科技）则是一家成立不到三年的独立模型公司。 12 月 7 日，Sand.ai 正式开放了 MAGI-2 的国内标准 API 和 Batch API，后者专门面向有大规模视频生产需求的企业，单批最多可以提交 5 万条生成任务。 从",
       "translated": "",
@@ -222,7 +122,7 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_5",
+      "id": "rss_极客公园_6",
       "author": "极客公园",
       "text": "\n        70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」\n       - 作者｜Wildcard 编辑｜靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。 输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出 5 条 JSON 格式的结果。里面没有一条 SEO 营销聚合页，直接捞出了 2026 年的几篇 arXiv 最新检索论文，以及独立工程师 Sara Zan 探讨 grep 与向量数据库优劣的技术长文。 提供这个接口的公司叫 Exa。 就在当地时间 12 月 9 日，这家连 C 端网页搜索首页都主动砍掉的 AI 搜索基础设施公司，宣布完成 5 亿美元 D 轮融资，投后估值直接飙到了 70 亿美元。 把时间轴拉长一点，更能看出硅谷资本对它的狂热。2024 年 7 月 A 轮融资时，它只拿了 Lightspeed 领投的 1700 万美元；2025 年 9 月 Benchmark 领投 B 轮，估值到 7 亿美元；今年 5",
       "translated": "",
@@ -232,17 +132,7 @@
       "retweets": null
     },
     {
-      "id": "rss_触乐_3",
-      "author": "触乐",
-      "text": "当一位四十多岁的电竞选手选择退役 - 11月末，《坦克世界》的世界赛总决赛在重庆举办。赛前，赛事方的工作人员向我介绍选手和解说嘉宾，说着说着，他忽然提起一个人：&ldquo;如果老刀能来就好了。&rdquo; &ldquo;老刀？&rdquo; &ldquo;他是一个很有名的老选手，前段时间退役了。我们希望他能来重庆线下做解说，但他婉拒了。&rdquo;工作人员的语气里明显带着遗憾。 我问了几句，才知道这位被大家称为&ldquo;老刀&rdquo;的职业选手已经四十多岁了，也有人叫他&ldquo;刀哥&rdquo;、&ldquo;刀爷&rdquo;。他从2011年起开始接触《坦克世界》，到今年已经打了快十五年的比赛。在这十五年里，老刀以队长、指挥和俱乐部管理者的身份活跃在职业圈，带领战队两次打进世界赛决赛，一度来到距离世界冠军只有一步之遥的位置。 然而在今年10月，老刀在直播中突然宣布：他要退役了。 对于关注《坦克世界》的玩家来说，&ldquo;老刀&rdquo;是一个很难被略过不提的名字。他从游戏早期一路征战到今天，经历过国服职业赛事的几轮更迭，也见证了许多选手在战场上的成长与告别。",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291836.html",
-      "createdAt": "Thu, 10 Dec 2026 19:38:00 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_6",
+      "id": "rss_极客公园_7",
       "author": "极客公园",
       "text": "\n        当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」\n       - 今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent 用同一套 DuckDB 查询语言，就能把亚马逊旗下各种数据分析服务都调动起来。」「为 Agent 重构云基础设施」，是贯穿今年大会的主线。芯片决定了大模型跑得多快，但一个 Agent 能不能真替人干活，还得看它能不能从企业自己的数据库里找到答案。老板随口问一句「上个月收入怎么少了」，大模型张口就能编出十种听起来头头是道的猜测；可要想找到真正的原因，还得老老实实去查订单、退款和回款记录。数据库，就这么成了 Agent 基础设施里绕不开的一环。三个月前，亚马逊收购了 DuckDB 背后的阿姆斯特丹公司 DuckLabs，同",
       "translated": "",
@@ -252,27 +142,7 @@
       "retweets": null
     },
     {
-      "id": "rss_触乐_4",
-      "author": "触乐",
-      "text": "触乐夜话：进行了一些回忆 - 触乐夜话，每天胡侃和游戏有关的屁事、鬼事、新鲜事。 熟悉的创作者们正在离开我们（图/小罗） 麻枝准先生去世了。 我还记得大约是2010年的夏天，天气很热，我每周会在父母出门之后悄悄打开电脑，在土豆网上搜索《Angel Beats!》。那时候，我刚知道原来动画不止会在电视台上播出，有一些自称&ldquo;字幕组&rdquo;的神秘组织会每周把新的动画放上网，无偿地让人观看；我还知道原来海外的许多动画是每周更新的，通过网络，另一种文化离我们这么近。 我已经不太记得《Angel Beats!》的剧情了，只记得女主角立华奏有一个弹琴的名场面，让我印象很深，我隐约记得这是一个非常感人的故事，以至于后来我都不敢再打开和讨论它，反而后来渐渐地就忘了；后来B站逐渐成了看动画的主流平台，又有一部叫《未闻花名》的动画火了起来，女主角本间芽衣子也是和立华奏一样的白发，她们的故事是不一样的，但同样让观众非常感动，当时B站的动画混剪刚刚兴起，我印象里常有人把她们剪在一起。有人在混剪视频里刷弹幕，为立华奏写了一首人物小诗（当年看的时候还让人很感动，现在重新搜了下，已经感觉非常羞耻了，",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291835.html",
-      "createdAt": "Thu, 10 Dec 2026 19:24:00 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_触乐_5",
-      "author": "触乐",
-      "text": "我们偷偷潜入新联邦，为你揭秘《鸣潮：永明的烬焰》 - 这么说吧，《鸣潮》太会进步了。 12月6日，触乐受邀参加了在广州举办的《鸣潮：永明的烬焰》试玩会。这是我试玩结束后最明显的感受。其中的重点在于那个&ldquo;会&rdquo;字。 &ldquo;永明的烬焰&rdquo;是《鸣潮》即将在4.0版本开启的年度篇章的名字，这次试玩会开放了新版本部分内容给大家试玩。最核心的内容，其实已经在11月21日发布的《鸣潮：永明的烬焰》实机演示中有所展现，包括新角色安娜和露希尔，以及可穿戴式机甲&ldquo;隧铠&rdquo;。 由于现场不能录屏和拍照，我是凭借记忆讲述这次试玩的体验。不过，今天官方也放出了部分实机内容。玩家们也不用着急，明天就是新版本前瞻，届时还会有更多信息释出。 试玩会现场布置得很漂亮 ■ 1. 《鸣潮》从开服以来的变化，大家有目共睹。我一直觉得《鸣潮》的制作团队有一个特别值得关注的地方：他们很擅长把每次版本更新变成一次技术迭代的试验机会，并将经过验证的技术和经验沉淀下来，成为后续版本继续突破的基础。 以这次推出的新载具隧铠为例。《鸣潮》在2.0版本的黎那汐塔引入翱翔系统，让玩家",
-      "translated": "",
-      "url": "http://www.chuapp.com/article/291834.html",
-      "createdAt": "Thu, 10 Dec 2026 19:23:31 +0800",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_7",
+      "id": "rss_极客公园_8",
       "author": "极客公园",
       "text": "\n        一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业\n       - 硬件越来越像机器人，做它的人却不像工程师了。作者｜Li Yuan编辑｜郑玄没有螺旋桨的嗡鸣，也没有任何绳索牵引，一只扑翼仿生蝴蝶就这样扇着轻薄的翅膀，晃晃悠悠飞进了会场半空。这是地瓜机器人 DDC 2026 首届黑客松的决赛现场——近 3000 人报名，筛出 124 位选手在会场里限时 48 小时把想法落到硬件真机上，最终只有 10 组能站上这个舞台。就在蝴蝶腾空的那一刻，全场几乎所有人的视线都被钉在了半空里。平时看惯了硬核项目的评委席全员爆灯：科沃斯 CEO 钱程直言，自己平时不太认可机器人玩具，但这一只很想买给女儿；线性资本创始合伙人王淮干脆直接摸出手机，给台上选手发私信催着下单。更有趣的反差在台上——这只蝴蝶的研发主创，是一位来自山东小县城的初一女孩。她此前花了一年多自己打磨出这只定价 1100 元的仿生蝴蝶，这次带着它来黑客松，又在 48 小时里和搭档一起跑通了多机集群控制算法。今年是我连续第三年来逛地瓜的活动，但像今年这样站在场边看得移不开眼、打心底觉得有意思，还是头一回。脱胎于地平线",
       "translated": "",
@@ -282,7 +152,7 @@
       "retweets": null
     },
     {
-      "id": "rss_极客公园_8",
+      "id": "rss_极客公园_9",
       "author": "极客公园",
       "text": "\n        新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」\n       - 作者｜Moonshot 编辑｜郑玄 现在，生成一段 15 秒的 AI 视频，最低只要 1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频生成的时长拉到了 45 秒，支持最高 1080P 的画面输出，以及多达 70 个多模态参考素材。Prime 版本则在此基础上进一步提升了生成速度。 而赶在新一代视频模型上线的节点，TapNow 也推出了 CreativeOS 2.0，升级了 Agent 创作画布，并带来了 Cinemap 世界引擎和 Monta 后期引擎，覆盖从前期筹备、搭景、拍摄，到剪辑、视觉包装和调色的影视制作流程。 这次体验，",
       "translated": "",
@@ -292,7 +162,7 @@
       "retweets": null
     },
     {
-      "id": "rss_BBC中文_9",
+      "id": "rss_BBC中文_11",
       "author": "BBC中文",
       "text": "花23萬元能買個「鐵飯碗」？BBC調查中國的招聘陷阱 - BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
       "translated": "",
@@ -302,7 +172,7 @@
       "retweets": null
     },
     {
-      "id": "rss_爱范儿_8",
+      "id": "rss_爱范儿_10",
       "author": "爱范儿",
       "text": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大 - 「标准版 Pro」#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "translated": "",
@@ -312,7 +182,7 @@
       "retweets": null
     },
     {
-      "id": "rss_爱范儿_9",
+      "id": "rss_爱范儿_11",
       "author": "爱范儿",
       "text": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元 - 不像 AMG，却又很 AMG。#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "translated": "",
@@ -322,37 +192,7 @@
       "retweets": null
     },
     {
-      "id": "rss_BBC中文_11",
-      "author": "BBC中文",
-      "text": "「人類動物園」：種族歧視如何被包裝成娛樂與教育 - 19世紀至20世紀初，歐美盛行舉辦「人類動物園」（human zoos），公開「展覽」來自殖民地的族群。近期，法國將六名曾在巴黎遭展示的非洲原住民遺骸歸還故土，再次引發外界反思。",
-      "translated": "",
-      "url": "https://www.bbc.com/zhongwen/articles/c6kg74r21pxpo/trad?at_medium=RSS&at_campaign=rss",
-      "createdAt": "Thu, 10 Dec 2026 09:52:43 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_爱范儿_10",
-      "author": "爱范儿",
-      "text": "前 iOS 灵魂设计师，正在为 AI 重新发明手机 - 先造一颗恒星，再造一群行星#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "translated": "",
-      "url": "https://www.ifanr.com/1700177?utm_source=rss&utm_medium=rss&utm_campaign",
-      "createdAt": "Thu, 10 Dec 2026 08:32:57 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_爱范儿_11",
-      "author": "爱范儿",
-      "text": "快 20 岁的 Kindle 越卖越贵，为什么买单的年轻人却越来越多？ - 如何选择和使用技术，本身就是一种品味#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "translated": "",
-      "url": "https://www.ifanr.com/1700155?utm_source=rss&utm_medium=rss&utm_campaign",
-      "createdAt": "Thu, 10 Dec 2026 08:18:28 +0000",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_9",
+      "id": "rss_极客公园_10",
       "author": "极客公园",
       "text": "\n        英伟达将 CEO 黄仁勋的年薪降至 1 美元；《流浪地球 3》首支片段发布：华为成独家手机合作伙伴；李飞飞出任 AMD 首席科学家｜极客早知道\n       - 英伟达将 CEO 黄仁勋的年薪降至 1 美元，2028 财年结束前无任何奖金 12 月 10 日，英伟达提交的一份文件中宣布，黄仁勋的年度基本工资将降至 1 美元，并且在 2028 财年结束前，不再领取任何额外的现金激励或股权奖励。 在之前的三个财年里，黄仁勋每年的总薪酬都超过 3,400 万美元（现汇率约合 2.27 亿元人民币）。 在周三的文件中，英伟达还透露，将向克雷斯发放 25 万美元（现汇率约合 167.1 万元人民币）的现金津贴，以及目标价值为 2,000 万美元（现汇率约合 1.34 亿元人民币）的限制性股票单位（分两年归属）。文件表示，这笔奖励是「为了表彰克雷斯在担任公司临时 CEO 期间承担的重大额外责任」。 虽然从绝对金额来看，黄仁勋的降薪幅度很大，但这只占他财富的一小部分。根据彭博亿万富翁指数，截至周三收盘，他的身家高达 1,112 亿美元（现汇率约合 7,433.61 亿元人民币），其",
       "translated": "",
@@ -392,112 +232,272 @@
       "retweets": null
     },
     {
-      "id": "rss_芥末堆_8",
-      "author": "芥末堆",
-      "text": "中办、国办印发《关于深入推进基础教育高质量发展的意见》 - 面向到2035年建成教育强国目标，对深入推进基础教育高质量发展作出全面系统部署。",
+      "id": "rss_Solidot_1",
+      "author": "Solidot",
+      "text": "家里的生态系统 - 人们通常不会把自己的家看作生态系统。但一项迄今为止规模最大的室内生物多样性调查已识别出栖息于加拿大和美国住宅、办公室及其他室内空间的近 2100 种生物。该项目约有 3000 名志愿者参与，分别记录下在自家客厅、地下室和厨房中发现的野生昆虫及其他生物。在排名前十的物种中，有 5 种昆虫、4 种蜘蛛和 1 种蜈蚣。亚洲瓢虫（Harmonia axyridis）位居榜首，这是一种带斑点的小型昆虫，常在冬季寻找室内避寒。数据来自名为“永不独居”（Never Home Alone）的社区科学项目，项目邀请志愿者提交室内野生动植物观测记录至 iNaturalist 平台。iNaturalist 是一个在线平台兼移动应用，用户可记录并标注所遇到的野生动物、植物及其他生物。研究将“室内野生生物”定义为并非由人类刻意带入室内的所有生物，因此不包括宠物和盆栽植物。",
       "translated": "",
-      "url": "https://www.jiemodui.com/N/139716.html",
-      "createdAt": "Sun, 06 Dec 2026 01:02:43 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_芥末堆_9",
-      "author": "芥末堆",
-      "text": "【GET2026】杨勇文：科技支撑，助力县域高中向好向上 - 分享如何将教学经验转化为可执行、可追踪、可复盘的系统化管理机制。",
-      "translated": "",
-      "url": "https://www.jiemodui.com/N/139715.html",
-      "createdAt": "Sun, 06 Dec 2026 01:00:47 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_芥末堆_10",
-      "author": "芥末堆",
-      "text": "【GET2026】博悦智联殷述军：健康学校的 AI 新底座 - 让“健康第一”成为每天可以做到的事情。",
-      "translated": "",
-      "url": "https://www.jiemodui.com/N/139714.html",
-      "createdAt": "Sun, 06 Dec 2026 00:58:04 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_芥末堆_11",
-      "author": "芥末堆",
-      "text": "【GET2026】作业帮李元新：从作业切入，AI进校迎来可规模化落地的新方案 - AI进校要真正落地，需要回答三个问题。",
-      "translated": "",
-      "url": "https://www.jiemodui.com/N/139713.html",
-      "createdAt": "Sun, 06 Dec 2026 00:54:28 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_极客公园_0",
-      "author": "极客公园",
-      "text": "\n        GPT-6.3 Astra发布，解锁音频理解；央视曝光 AI 短剧课程骗局；《GTA 6》获 TGA 2026 年度游戏｜极客早知道\n       - OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 12 月 12 日消息，OpenAI 发布全新旗舰 AI 模型 GPT-6.3 Astra，官方称其更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作领域全面拓展能力边界。 GPT‑6.3 Astra 即日起在 ChatGPT 和 Codex 中向所有 Plus、Pro、Business、Edu 和 Enterprise 用户逐步推出，同时在 API 中以 gpt-6.3-astra 的名称提供。 API 中每百万 Token 的价格与 GPT-6.2 Astra 保持不变：输入为 8 美元（注：现汇率约合 53.5 元人民币），缓存输入为 0.40 美元（现汇率约合 2.7 元人民币），输出为 40 美元（现汇率约合 267.5 元人民币）。 在智能体编程测试 Terminal-Bench 4.1 中，GPT-",
-      "translated": "",
-      "url": "http://www.geekpark.net/news/375291",
-      "createdAt": "Sat, 12 Dec 2026 08:44:27 +0800",
+      "url": "https://www.solidot.org/story?sid=86155",
+      "createdAt": "Sun, 13 Dec 2026 23:29:49 +0800",
       "likes": null,
       "retweets": null
     },
     {
       "id": "rss_IT之家_0",
       "author": "IT之家",
-      "text": "盖茨锐评黄仁勋复职风波：他很出色，但没他英伟达也能蓬勃发展 - IT之家 12 月 12 日消息，彭博社昨日（12 月 11 日）发布博文，报道称针对黄仁勋复职风波，微软联合创始人比尔 · 盖茨（Bill Gates）罕见就政商关系发声，直言政府直接介入企业董事会“非常不寻常”，这不是事情应有的运作方式。盖茨在接受采访时表示，政府不该打电话给董事会并影响企业决策。他还提到，美国政府在英伟达竞争对手英特尔持有股份，这种角色交织值得警惕。彭博社报道这场风波始于 11 月 12 日，英伟达董事会因婚外情等因素，当天宣布罢免黄仁勋。不过仅时隔 11 天，在特朗普干预下，黄仁勋重新出任首席执行官。消息震动硅谷，也引发外界对英伟达治理独立性的质疑。盖茨认为，英伟达并非离不开黄仁勋，即使黄仁勋不再担任首席执行官，英伟达也能蓬勃发展。IT之家翻译盖茨相关内容如下：他 [指黄仁勋] 做得非常出色，但英伟达有很多优秀的人才能够继续做好工作。我相信他现在处理这些事情肯定相当困难。我想知道，如果他们建立一套能够明确继任者的汇报机制，董事会是否会在这方面做出一些改变。",
+      "text": "Anthropic 调查：用户担忧丧失独立思考能力 - IT之家 12 月 14 日消息，许多 AI 用户已经发现，自己在日常生活中对这项技术产生了过度依赖。在 Anthropic 针对 180 个国家共 490,074 名 Claude 用户展开的调查（当地时间 12 月 10 日发布）中，有 215,038 名参与者在没有被直接问及的情况下，主动提出了 AI 依赖问题。IT之家注意到，在这部分人群中，62% 的人表示已经观察到了过度依赖的迹象：其中 30% 仅在自身看到了这种现象，22% 仅在他人身上看到了这种现象，还有 10% 的人表示自己和他人都有。其余 38% 的人则担心这种情况可能会发生。据 Anthropic 称，许多受访者最害怕的是丧失独立思考的能力。此外，也有人担心这会影响到自己与他人的关系。一位来自日本的受访者这样描述道：“我已经停止思考了。起初，在把问题交给 AI 之前，我还会多花点心思自己琢磨一下，理清关键要点；但最近我甚至懒得想那么多了，直接张嘴就问。这感觉就像个小学生一样，只会说：‘我们去问妈妈吧。’”还有人表示，哪怕只是处理简单的日常琐事或回复私人信息，他",
       "translated": "",
-      "url": "https://www.ithome.com/1/040/815.htm",
-      "createdAt": "Sat, 12 Dec 2026 01:08:11 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_BBC_5",
-      "author": "BBC",
-      "text": "Temperatures could reach 17C as exceptionally mild weather heads for the UK - After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.",
-      "translated": "",
-      "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
-      "createdAt": "Sat, 12 Dec 2026 01:03:27 GMT",
-      "likes": null,
-      "retweets": null
-    },
-    {
-      "id": "rss_爱范儿_0",
-      "author": "爱范儿",
-      "text": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司 - · iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 · Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 · 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "translated": "",
-      "url": "https://www.ifanr.com/1700690?utm_source=rss&utm_medium=rss&utm_campaign",
-      "createdAt": "Sat, 12 Dec 2026 01:00:13 +0000",
+      "url": "https://www.ithome.com/1/041/275.htm",
+      "createdAt": "Sun, 13 Dec 2026 23:19:33 GMT",
       "likes": null,
       "retweets": null
     },
     {
       "id": "rss_IT之家_1",
       "author": "IT之家",
-      "text": "OpenAI 首款消费级 AI 硬件跳票，奥尔特曼喊话媒体别跟进爆料内容 - IT之家 12 月 12 日消息，《财富》杂志昨日（12 月 11 日）发布博文，报道称 OpenAI 的首款消费级硬件设备（非首款联名硬件）将推迟至 2027 年公布。在围绕着新一代模型 GPT-6.3 Astra 举行的记者会上，OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）罕见谈及这款设备。他表示，真正意义上的全新形态产品十分罕见，并恳请媒体不要报道可能出现的泄露消息，表示“请让我们给大家一个惊喜”。IT之家查询相关资料，这款产品由 OpenAI 与前苹果传奇设计师乔纳森 · 艾维（Jony Ive）合作开发，原计划在 2026 年首次亮相，并于 2027 年年初发售。在本次记者会上，奥尔特曼并未公开具体推迟原因。该媒体推测推迟背后或有多重因素。OpenAI 与苹果的商业秘密诉讼缠身，有供应商因担心失去苹果订单而中断合作，迫使 OpenAI 另寻制造商。此外，Dots 算力需求高、公司正筹备明年 IPO，以及首次涉足硬件领域的经验不足，都可能影响节奏。报道称目前 OpenAI 对设备",
+      "text": "新规实施后开机广告并未消失，央视披露“一键看电视”还有哪些门槛 - IT之家 12 月 14 日消息，今年 11 月 27 日，国家广播电视总局《有线广播电视运营服务管理规定》《交互式网络电视运营服务管理暂行规定》正式施行。这两项规章均明确，有线电视与 IPTV 运营服务提供者应坚持直播优先原则，实现开机看全屏直播功能，设置频道回看入口，不得播放开机广告。违规者由县级以上广播电视主管部门责令改正，给予警告、通报批评；情节严重的，并处 1 万元以上 10 万元以下罚款。图源：Pexels然而，新规实施半个多月后，有不少用户反馈，“开机广告”似乎并未彻底消失。央视新闻今日报道披露了“一键看电视”还有哪些门槛。报道提到，电视开机广告有两个来源：其一是有线电视运营商和 IPTV（交互式网络电视）运营商，也就是大家更常提及的“机顶盒”；其二是电视厂商的 OTT（通过互联网向终端提供 IP 视频和互联网应用融合的服务系统）运营服务。对于“不得播放开机广告”，此次新规约束的只是前者，智能电视机对应的要求则是“应支持优先呈现直播频道功能，提供便捷设置入口”，也就是说，智能电视自带系统及独立 OTT 盒",
       "translated": "",
-      "url": "https://www.ithome.com/1/040/814.htm",
-      "createdAt": "Sat, 12 Dec 2026 00:55:32 GMT",
+      "url": "https://www.ithome.com/1/041/274.htm",
+      "createdAt": "Sun, 13 Dec 2026 23:19:32 GMT",
       "likes": null,
       "retweets": null
     },
     {
       "id": "rss_IT之家_2",
       "author": "IT之家",
-      "text": "消息称 OpenAI 今年 Q4 多个核心业务板块营收未达目标，企业产品销售额低于预期 42% - IT之家 12 月 12 日消息，《华尔街日报》北京时间今天（12 日）上午报道称，OpenAI 今年第四季度多个核心业务板块的营收表现均未达到预期，其中企业产品的销售额较目标低 42%。报道还指出，OpenAI 面向重要客户的销售额在 11 月大幅下滑，与此同时，公司在争取大型客户广告业务方面也进展不顺。为扭转此前产品发布遇冷的局面，OpenAI 推出了新模型 GPT-6.3 Astra。报道指出，上个月发布的上一代 Astra 模型受到部分早期用户批评，被评价为表现不稳定、风格古怪，还有用户抱怨使用体验令人沮丧。上一代模型未能获得理想反响，也给 OpenAI 带来了新的压力。公司不仅需要继续追赶长期竞争对手 Anthropic，还要为计划于明年进行的公开上市积蓄势头。与此同时，OpenAI 仍在推进新一轮融资，但此前已下调融资目标和估值目标。",
+      "text": "外媒整理 Epic 游戏商城数据，预测 2026 年度冬季假日免费游戏“每日喜加一”作品类型详情 - IT之家 12 月 14 日消息，Epic 游戏商城 2026 年冬季假日神秘免费游戏活动已经正式开启，首款免费游戏为《碧海黑帆》豪华版（Skull and Bones Deluxe Edition）。第二款神秘游戏预计将于 12 月 17 日上线。按照 Epic 过去几年的假日促销安排，每日免费游戏通常仅提供 24 小时领取时间，活动结束后便会公布下一款作品。这意味着从 12 月 17 日开始，玩家每天都可能迎来一款新的免费游戏。外媒 EGData 结合 Epic 游戏商城此前 2023 年、2024 年和 2025 年的活动安排，对今年的免费游戏数量、发布时间以及可能的游戏类型进行预测，IT之家随附如下：预计时间活动时长往年同期参考作品今年可能的游戏类型12 月 10 日至 12 月 17 日7 天《命运 2：遗产合集》《指环王：重返莫瑞亚》《霍格沃茨之遗》3A 大作或知名作品，已确认《碧海黑帆》豪华版12 月 17 日至 12 月 18 日24 小时《地下城与勇士：决斗》《吸血鬼",
       "translated": "",
-      "url": "https://www.ithome.com/1/040/813.htm",
-      "createdAt": "Sat, 12 Dec 2026 00:49:18 GMT",
+      "url": "https://www.ithome.com/1/041/273.htm",
+      "createdAt": "Sun, 13 Dec 2026 23:14:12 GMT",
       "likes": null,
       "retweets": null
     },
     {
-      "id": "rss_极客公园_1",
-      "author": "极客公园",
-      "text": "\n        爆款沉淀一年半后，小米眼镜想帮 AI 看清你\n       - 去年 6 月，初代小米 AI 眼镜上市，成为了智能眼镜行业内的爆款。据小米后来公布的数据，原本按三个月准备的货，20 多天就卖完了。按 IDC 今年 3 月发布的 2025 全年数据，在中国不带屏的音频和拍摄眼镜里，「小米依旧占据主要份额，华为、雷鸟、界环跟随其后」。但这并不代表初代小米眼镜是一款完美产品，甚至小米自己也这么看待这款产品。彼时负责小米 AI 眼镜业务的李创奇接受极客公园采访时表示，给初代打 60 分「是一个非常客观的描述」；他还说这个市场需要三年才可能成熟，到那时或许能做出七八十分的产品。如今已经过去了一年半，小米 AI 眼镜 Pro 正式发布，中国智能眼镜市场也迎来了冷静期。IDC 今年 9 月的数据显示，第二季度中国智能眼镜出货量同比下滑 8.0%，市场「首次出现负增长」。整个市场陷入了叫好不叫座的局面。面对这种情况，行业内现存的智能眼镜玩家都在各自寻找出路：有人在带显示功能的路线上更进一步，推出更轻便时尚的款式，乃至全彩版本；也有人坚持在音频眼镜这个细分赛道深度耕耘下去；还有同行已经",
+      "id": "rss_IT之家_3",
+      "author": "IT之家",
+      "text": "为《GTA 6》谱写史诗配乐，Justice 竟尚未亲自体验游戏 - IT之家 12 月 14 日消息，Justice 乐队已经拥有了一段充满传奇色彩的职业生涯，而现在，这对法国电子双人组又能在履历上添上浓墨重彩的一笔 —— 为史上最火爆的电子游戏配乐。Xavier de Rosnay 和 Gaspard Augé 不仅为《侠盗猎车手 6》（GTA 6）打造了原声音乐，还借此迎来了他们职业生涯中最火爆的单曲。最近他们接受了 BBC 的采访，畅谈了这一切。IT之家注意到，录制这套游戏原声大约花了两年时间。Justice 开玩笑说，他们为这款游戏录制的音乐，甚至比他们过去 25 年职业生涯里录的还要多。不过他们也坦言，这大概没法确切统计，因为这套配乐很大程度上是模块化的，由许多循环片段和序列组成，可以根据游戏的实际需求进行重新组合。《Flower in a Hurricane》（飓风中的花朵）也顺势成为了他们职业生涯中最火的单曲，这首歌是与 King Gizzard &amp; the Lizard Wizard、Tame Impala 以及 Sza 共同创作的。此外，他们还与仿佛永远不老",
       "translated": "",
-      "url": "http://www.geekpark.net/news/375290",
-      "createdAt": "Sat, 12 Dec 2026 00:37:53 +0800",
+      "url": "https://www.ithome.com/1/041/272.htm",
+      "createdAt": "Sun, 13 Dec 2026 23:11:17 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_4",
+      "author": "IT之家",
+      "text": "谷歌提升 Android Auto 最低系统要求，需安卓 11 起步 - IT之家 12 月 14 日消息，谷歌现已提高了 Android Auto 对手机操作系统版本的最低要求，正式将门槛提升至 Android 11。部分用户在手机连接汽车后，已经收到系统通知，提示 Android Auto 即将停止支持当前设备。这意味着仍在使用 Android 10 及更早版本系统的用户，将逐步失去这项车载互联功能。谷歌此次调整并非毫无征兆，去年 Android Auto 的最低系统要求就已经从更早版本提升至 Android 9，但此次进一步提高门槛仍会影响相当数量的用户。数据显示，目前仍有约 480 万人使用 Android 10 设备，另有约 360 万人仍在使用 Android 9 设备。此次调整将导致多款经典 Android 手机无法继续使用 Android Auto，包括初代 Galaxy Fold、OnePlus 5、初代 Pixel，以及 Galaxy S9 和更早推出的所有机型。对于希望继续使用 Android Auto 的用户而言，可能需要考虑更换一款能够运行 Android 1",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/271.htm",
+      "createdAt": "Sun, 13 Dec 2026 23:06:36 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_5",
+      "author": "IT之家",
+      "text": "华为在海外市场启动 EMUI 16 Beta 测试，外版 Mate 80 Pro 用户可参与 - IT之家 12 月 14 日消息，华为现已在海外市场启动 EMUI 16 Beta 测试计划，符合条件的用户可以报名体验新系统。其中，海外版华为 Pura X Max 机型已预装 EMUI 16，其他旧款机型预计将在未来几个月陆续获得正式版更新，目前想要提前体验 EMUI 16 的海外用户可以参与官方 Beta 测试计划，以提前尝鲜新版系统。根据华为菲律宾论坛，目前支持报名的机型为 Mate 80 Pro，测试人数为 300 人，符合条件的海外用户可以打开手机上的华为 Beta 应用，按照提示报名参加测试。公开信息显示，EMUI 16 对系统界面进行了较大幅度的重新设计，同时加入了多项由 AI 驱动的新功能。华为个人智能助手 Celia 也迎来升级，官方称其智能化水平和使用体验均有所提升。",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/270.htm",
+      "createdAt": "Sun, 13 Dec 2026 23:03:41 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_6",
+      "author": "IT之家",
+      "text": "陶哲轩谈 AI 冲击：人类不再是智力宇宙的中心 - IT之家 12 月 14 日消息，陶哲轩表示，AI 模型正在让人类智能“退位”。事实上，陶哲轩甚至开始质疑，在未来“意识”是否还会那么重要。“我们正处于一场认知领域的哥白尼式革命的开端。”这位加州大学洛杉矶分校（UCLA）的数学天才在最近接受世界科学节联合创始人、物理学家布莱恩 · 格林（Brian Greene）的采访时表示。IT之家注意到，陶哲轩以 16 世纪波兰天文学家尼古拉 · 哥白尼（Nicolaus Copernicus）证明地球绕太阳公转的故事为例，指出人类过去曾不得不面对并接受自身的“无足轻重”。然而这一次，挑战根深蒂固观念的不再是敢于打破天主教教条的天文学家，而是 AI 模型。它们瞄准的是一个更为顽固的观念：人类的认知能力是衡量智能的绝对黄金标准。“未来，我们可能会发现一些此前从未认识到的智力活动类型。”陶哲轩说道。20 岁便获得数学博士学位的陶哲轩，一直站在 AI 进军数学及更广泛科学领域的前沿。他曾在美国国会和无数会议上发表演讲，主要是在 AI 生成的海量数学成果面前，颂扬人类智慧的不朽价值。不过，他也毫不避讳地",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/269.htm",
+      "createdAt": "Sun, 13 Dec 2026 23:02:35 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_机核_0",
+      "author": "机核",
+      "text": "江湖不是打打杀杀，而是人情故事：《影之刃零》的隐秘情事 - 本期时间轴制作：天行本期节目将是《影之刃零》系列故事节目的收尾。之前几期节目我们聊的都是这个江湖的骨架，这次我们来聊聊这个世界的灵魂——那些身处局中的人与情。",
+      "translated": "",
+      "url": "https://www.gcores.com/radios/223161",
+      "createdAt": "Sun, 13 Dec 2026 23:00:00 +0800",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_7",
+      "author": "IT之家",
+      "text": "动视将于明年 4 月 19 日公布《辛普森一家：横冲直撞》重制版详情，届时系列 IP 同步迎来 40 周年 - IT之家 12 月 14 日消息，动视宣布，将于 2027 年 4 月 19 日通过《辛普森一家：横冲直撞》（The Simpsons: Hit &amp; Run）重制版官方网站公布更多游戏详情。当天也是世界《辛普森一家》日，距离这部经典动画首次亮相恰好 40 周年。参考IT之家先前报道，《辛普森一家：横冲直撞》重制版在 TGA 2026 期间正式公布，官方当时发布了一段动画预告片，不仅调侃了颁奖典礼的各种庆祝活动，还借机讽刺了 2026 年游戏行业层出不穷的重制作品，以及那些沉迷童年游戏、不断追寻怀旧体验的玩家。本作将由曾参与开发《古惑狼赛车：氮气加速》和《使命召唤：现代战争 2》战役重制版的 Beenox 工作室负责制作。重制版以 2003 年推出的开放世界经典游戏为基础，将对画面、玩法和操作方式进行现代化升级，力求让这款老作品适应如今的游戏平台。目前官方尚未公布具体发售日期，仅确认计划于 2027 年夏季推出，登陆 PlayStation 5、XBOX Series ",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/268.htm",
+      "createdAt": "Sun, 13 Dec 2026 22:57:36 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_8",
+      "author": "IT之家",
+      "text": "《GTA 6》动态天气未达预期，玩家找到触发风暴天气的特殊办法 - IT之家 12 月 14 日消息，在《GTA 6》发售前，开发团队曾大力宣传其动态天气系统，并表示天气变化会影响游戏玩法。然而，部分玩家却发现雷奥尼达（Leonida）地图上的天气异常平静。在多次更新都未能带来暴风雨天气后，一位玩家通过进入一栋建筑意外解决了这个问题。《GTA 6》的天气系统特色在于，不同区域可以同时呈现不同的天气状况。NPC 也会对此做出相应反应，例如随着降雨的推移，路面上会留下积水。严重的飓风甚至会对飞行器造成损坏。然而，随着玩家推进杰森（Jason）和露西娅（Lucia）的剧情，许多人发现这些天气效果从未真正出现过。R 星（Rockstar）的艺术副总裁欧文 · 谢泼德（Owen Shepherd）澄清说，随着战役的推进，游戏内的天气会变得更加多变。这一解释让那些期望从第一章就能体验到动态天气的玩家感到沮丧。尽管如此，在第二次进行 200 小时的游玩过程中，YouTuber El Alemon 发现除了特定任务外，第四章依然没有暴风雨天气。随后，El Alemon 偶然发现了一个潜在的解决方案：在",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/267.htm",
+      "createdAt": "Sun, 13 Dec 2026 22:55:49 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_9",
+      "author": "IT之家",
+      "text": "Linux 平台 Windows 应用运行工具 Bottles 67.12 版本发布：新增 ARM64 开发构建，优化 .NET App 兼容性 - IT之家 12 月 14 日消息，Linux 平台 Windows 软件及游戏运行工具 Bottles 近日发布 67.12 版本，主要新增 ARM64 开发版构建支持，改善 .NET 应用兼容性，并进一步优化 Windows 环境（Bottle）的管理功能。据官方介绍，Bottles 的 Flatpak 开发版本现已同时面向 ARM64 和 x86_64 架构提供构建，使用 ARM 架构 Linux 系统的用户也能提前体验项目的最新开发进展。本次更新还调整了 Bottle 模板的使用方式。此前，用户只能在创建新 Bottle 时应用模板，现在也可以将模板应用到已有环境中。此外，如果所选模板需要的依赖组件尚未安装，Bottles 也能自动完成安装，减少用户手动配置 Windows 运行环境的工作。在兼容性方面，新版本针对依赖 .NET 的 Windows 应用进行了改进，通过链接 Proton 提供的 ICU DLL 文件提升兼容性，同时",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/266.htm",
+      "createdAt": "Sun, 13 Dec 2026 22:51:00 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_10",
+      "author": "IT之家",
+      "text": "《GTA 6》发售后，《荒野大镖客 2》《GTA 4》等在线玩家数创新高 - IT之家 12 月 14 日消息，在《侠盗猎车手 6》（GTA 6）发售前后的那段日子里，整个游戏圈都为之震动。不过，受这波热潮冲击最大的，还得是 R 星自家的其他游戏。无论是 R 星在《GTA 6》之前的上一部作品《荒野大镖客：救赎 2》，还是那些早已问世数十年、曾彻底改变游戏行业面貌的老款《GTA》作品，近期都纷纷迎来了新的巅峰。在《GTA 6》发售仅仅十天后，《荒野大镖客：救赎 2》在 Steam 上的同时在线人数就创下了历史新高。而在《GTA 6》发售仅三天后，曾长期霸榜“史上评分最高 GTA”的《GTA 4》也迎来了新的在线人数峰值。《GTA 6》是有史以来最成功的电子游戏，短短几天就狂揽数十亿美元。它无疑是给整个行业的一份重磅大礼，就在几天前的 TGA 颁奖典礼上，它还把包括“年度游戏”在内的多个奖项收入囊中。作为《GTA 6》发售前的最后一款 R 星大作，《荒野大镖客：救赎 2》在 11 月 29 日（《GTA 6》发售十天后）的 Steam 峰值在线人数达到了 105,033 人。这刷新了该作",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/265.htm",
+      "createdAt": "Sun, 13 Dec 2026 22:47:54 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_IT之家_11",
+      "author": "IT之家",
+      "text": "《逃离塔科夫》游戏服务器维护时间临时“无限期延长”，官方承诺发放补偿 - IT之家 12 月 14 日消息，据外媒 Insider-Gaming 报道，Battlestate Games 于 12 月 13 日在发布公告，称将暂时关闭《逃离塔科夫》游戏服务器进行维护，原计划停机时间为 6 小时。在停机 6 小时后，如今 Battlestate Games 重新发文，称维护时间将被“无限期延长”。目前官方尚未公布服务器重新开放的具体时间，并对停机给玩家带来的不便表示歉意，同时承诺向受影响的玩家发放补偿。Battlestate Games 在社交媒体公告中表示，此次维护过程中，开发团队发现有必要采取额外措施，以确保服务器重新开放后游戏能够平稳、正常运行。官方将在确认所有系统均正常工作后尽快恢复服务器访问，并承诺向所有受到服务器停机影响的玩家提供补偿。维护结束后，官方还将另行发布公告。值得注意的是，此次维护期限被无限期延长的情况相当罕见。据报道，这是 Battlestate Games 首次发布此类公告。以往即使需要延长维护时间，官方通常也会给出新的预计完成时间，尤其是在大型版本更新或赛季数",
+      "translated": "",
+      "url": "https://www.ithome.com/1/041/264.htm",
+      "createdAt": "Sun, 13 Dec 2026 22:39:48 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_8",
+      "author": "BBC",
+      "text": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says - The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 13 Dec 2026 22:00:49 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_SCMP_0",
+      "author": "SCMP",
+      "text": "Historian Alan Macfarlane on why 2.6 million young Chinese ask him for life and AI advice - Alan Macfarlane is a British anthropologist and historian, emeritus professor at the University of Cambridge, a life fellow of King’s College and co-founder of Cam Rivers Publishing. He investigates how modern societies took shape across Britain, Nepal, Japan and China and has written more than 20 books, including The Origins of English Individualism (1978) and Letters to Lily (2005). He first visited Chi",
+      "translated": "",
+      "url": "https://www.scmp.com/news/china/article/3377876/historian-alan-macfarlane-why-26-million-young-chinese-ask-him-life-and-ai-advice",
+      "createdAt": "Sun, 13 Dec 2026 22:00:22 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_TechCrunch_0",
+      "author": "TechCrunch",
+      "text": "In 2027, Apple could launch smart glasses and so many iPhones - Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "translated": "",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "createdAt": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_SCMP_1",
+      "author": "SCMP",
+      "text": "US-China trade breakthrough ‘unlikely’ at G20 meeting between Xi and Trump, companies say - Companies and business experts worldwide say they are closely watching the Group of 20 meeting this week and sideline events between US President Donald Trump and Chinese President Xi Jinping but expect little progress on their major concerns, including Chinese overcapacity, threats of US-China decoupling and tech and tariff volatility. “From what we see on the ground, meetings like the G20 rarely or neve",
+      "translated": "",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377919/us-china-trade-breakthrough-unlikely-g20-meeting-between-xi-and-trump-companies-say",
+      "createdAt": "Sun, 13 Dec 2026 21:48:20 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_2",
+      "author": "BBC",
+      "text": "Burnham will stay and call out Putin if he joins G20 via video - The prime minister tells reporters he will stay in meetings to \"call out\" Russia's invasion of Ukraine.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 13 Dec 2026 21:36:18 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_7",
+      "author": "BBC",
+      "text": "Burnham rejects claims his Man City dealings look 'dodgy' - The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 13 Dec 2026 21:00:24 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_0",
+      "author": "BBC",
+      "text": "Serbia explosion death toll rises to 14 as thousands still displaced - The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 13 Dec 2026 20:59:41 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_Solidot_2",
+      "author": "Solidot",
+      "text": "OpenAI 发布扩展黎曼猜想证明 - OpenAI 发布了一系列新的数学论文手稿，其中包括 ABC 猜想和扩展黎曼猜想的证明。扩展黎曼猜想的证明代码已通过 Lean 的验证。OpenAI 竞争对手 Anthropic 的数学家 Levent Alpöge 在三周前公布了黎曼猜想的证明，但其结果晦涩难懂，相比下 OpenAI 的结果则简单易懂多了。OpenAI 的扩展黎曼猜想证明是基于张量理论（tensor theory），与 Anthropic 的方法存在显著差异。",
+      "translated": "",
+      "url": "https://www.solidot.org/story?sid=86154",
+      "createdAt": "Sun, 13 Dec 2026 20:56:10 +0800",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_11",
+      "author": "BBC",
+      "text": "A plea that moved the PM - Goodburn wins Helen Rollason award - Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 13 Dec 2026 20:18:05 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_TechCrunch_1",
+      "author": "TechCrunch",
+      "text": "The best apps to make new friends right now - We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "translated": "",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "createdAt": "Sun, 13 Dec 2026 20:00:00 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_3",
+      "author": "BBC",
+      "text": "Kane wins BBC Sports Personality of the Year 2026 - England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 13 Dec 2026 19:42:44 GMT",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_TechCrunch_2",
+      "author": "TechCrunch",
+      "text": "Claude users’ biggest request is AI safety - Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "translated": "",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "createdAt": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "likes": null,
+      "retweets": null
+    },
+    {
+      "id": "rss_BBC_4",
+      "author": "BBC",
+      "text": "A year on from Bondi shooting, a divided Australia looks for hope - Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "translated": "",
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "createdAt": "Sun, 13 Dec 2026 19:02:42 GMT",
       "likes": null,
       "retweets": null
     }
